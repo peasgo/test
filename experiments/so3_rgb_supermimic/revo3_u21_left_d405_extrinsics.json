@@ -1,0 +1,16 @@
+{
+  "parent_frame": "left_hand_base_link",
+  "child_frame": "d405_color_optical",
+  "translation_m": [0.1677434392191423, 0.01861691445129946, -0.0026934671885616114],
+  "quaternion_xyzw": [-0.3092730995023192, -0.3310307360483914, 0.630759836117624, 0.6300085958591016],
+  "calibration": {
+    "method": "provisional_transfer_from_same_style_right_hand_mount",
+    "source_file": "extrinsics.json",
+    "source_parent_frame": "right_hand_base_link",
+    "source_camera_serial": "260322275530",
+    "source_transform": "T_wrist_color_optical",
+    "left_hardware_verified": false,
+    "absolute_accuracy_verified": false,
+    "assumption": "Same physical camera-to-wrist mount and equivalent wrist axis conventions; no reflection was applied."
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "task": "revo3-left-fixedbase-yaw",
+  "hand": "left",
+  "palm_position": [
+    0.0745,
+    0.065,
+    0.04
+  ],
+  "palm_rotation": [
+    [
+      0.0,
+      0.0,
+      1.0000000000000002
+    ],
+    [
+      0.0,
+      -1.0000000000000002,
+      0.0
+    ],
+    [
+      1.0000000000000002,
+      0.0,
+      0.0
+    ]
+  ],
+  "palm_normal_world": [
+    0,
+    0,
+    1
+  ],
+  "object_position": [
+    0.1945,
+    0.065,
+    0.09500000000000001
+  ],
+  "world_yaw_axis": [
+    0,
+    0,
+    1
+  ],
+  "palm_local_yaw_axis": [
+    1,
+    0,
+    0
+  ],
+  "desired_yaw_direction": "clockwise_viewed_from_above",
+  "mount_basis": "cad_seating_not_hardware_measurement",
+  "hardware_pose_calibrated": false,
+  "model_sha256": "c273817ad72a90788857ed8b09c067fccf073d8fd9e932598f121dd539a9b557",
+  "physics_steps": 0,
+  "feasible_URDF_joint_limits": true
+}
