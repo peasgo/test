@@ -1,0 +1,109 @@
+{
+  "schema": "revo3_left_fixedbase_mount_v1",
+  "unix": 1794558457.5757003,
+  "mount_basis": "cad_seating_not_hardware_measurement",
+  "table": {
+    "top_world_z_m": 0.0,
+    "interpretation": "Infinite fixed plane; cradle bottom STL Z0 lies on table."
+  },
+  "cradle_world": {
+    "position_m": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "quaternion_wxyz": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "source_stl": "assets/fixture_training/base_cradle_print.stl",
+    "source_scale_to_m": 0.001
+  },
+  "hand_base_world": {
+    "body_name": "left_hand_base_link",
+    "position_m": [
+      0.0745,
+      0.065,
+      0.04
+    ],
+    "rotation_matrix": [
+      [
+        0.0,
+        0.0,
+        1.0
+      ],
+      [
+        0.0,
+        -1.0,
+        0.0
+      ],
+      [
+        1.0,
+        0.0,
+        0.0
+      ]
+    ],
+    "quaternion_wxyz": [
+      0.0,
+      0.7071067811865476,
+      0.0,
+      0.7071067811865476
+    ]
+  },
+  "palm_normal_world": [
+    0.0,
+    0.0,
+    1.0
+  ],
+  "seating_constraints": {
+    "aperture_center_YZ_m": [
+      0.065,
+      0.04
+    ],
+    "aperture_size_YZ_m": [
+      0.0528,
+      0.0408
+    ],
+    "hand_neck_local_XY_size_m": [
+      0.04,
+      0.052
+    ],
+    "hand_neck_local_Z_m": [
+      0.0,
+      0.012
+    ],
+    "hand_shoulder_local_Z_m": 0.012,
+    "cradle_seating_face_world_X_m": 0.0865,
+    "shoulder_plane_equation": "root_X + local_Z_shoulder = .0865m",
+    "nominal_neck_per_side_clearance_m": 0.0004
+  },
+  "fastener_registration": {
+    "user_confirms_corresponding_wrist_mounting_holes": true,
+    "user_knows_hole_direction": false,
+    "fastener_hole_geometry_uniquely_registered": false,
+    "note": "Pose uses neck center and shoulder seating. Visual STL does not uniquely certify actual matching screw-hole axes."
+  },
+  "sampled_raw_base_interference": {
+    "hand_surface_and_vertex_samples": 8688,
+    "inside_cradle_samples": 0,
+    "samples_deeper_than_50um": 0,
+    "maximum_sampled_penetration_m": 0.0,
+    "source_hand_watertight": false,
+    "source_cradle_watertight": true
+  },
+  "locked_model_connection": "Hand base, cradle and table are fixed relative to world; no support freejoint.",
+  "simulation_mount_acceptable": true,
+  "hardware_pose_calibrated": false,
+  "limitations": [
+    "Sampled geometry, not a certified global signed-distance bound.",
+    "The reverse insertion direction is geometrically possible; this branch places the hand toward the longer cradle base side, matching the current preview.",
+    "Printed shrinkage, clamp preload, screw heads, cables, mount deflection and actual hardware zero are unmeasured.",
+    "Full left finger/reset/object clearance must be checked after assembly with the training scene."
+  ],
+  "source_hashes": {
+    "/home/shuyang/base_cradle_print.stl": "0ee6a7cb04a1ebb4b424adfe2cda91a39a3359e5e972dcc9972a62e7540dbcc8",
+    "/home/shuyang/src/tron2_revo3_description/assets/meshes/hands/visual/left/left_hand_base_link.STL": "b98409b0fec747c97351843fa9edfae352a7f665d4ddd4dc8938118e2b555843"
+  }
+}

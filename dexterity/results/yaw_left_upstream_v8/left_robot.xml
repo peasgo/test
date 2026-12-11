@@ -1,0 +1,538 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mujoco model="revo3_left_fixedbase_yaw_mirrored_right_prior">
+  <compiler angle="radian" autolimits="true" fusestatic="false" inertiafromgeom="false" />
+  <option timestep=".0001" gravity="0 0 -9.81" integrator="implicitfast" />
+  <size nconmax="4000" njmax="16000" />
+  <asset>
+    <mesh name="left_mesh_0000" file="assets/hand_visual/left_hand_base_link.STL" scale="1 1 1" maxhullvert="-1" />
+    <mesh name="left_mesh_0001" file="assets/hand_visual/left_palm_led_link.mujoco.stl" scale="1 1 1" maxhullvert="-1" />
+    <mesh name="left_mesh_0002" file="assets/hand_visual/left_palm_link__revo3_white_pc.stl" scale="1 1 1" maxhullvert="-1" />
+    <mesh name="left_mesh_0003" file="assets/hand_visual/left_palm_link__revo3_aluminum.stl" scale="1 1 1" maxhullvert="-1" />
+    <mesh name="left_mesh_0004" file="assets/hand_visual/left_palm_rubber_link.STL" scale="1 1 1" maxhullvert="-1" />
+    <mesh name="left_mesh_0005" file="assets/hand_visual/left_palm_touch_link.STL" scale="1 1 1" maxhullvert="-1" />
+    <mesh name="left_mesh_0006" file="assets/left_mirrored_optimized/left_hand_base_link_000.obj" scale="1 1 1" maxhullvert="-1" />
+    <mesh name="left_mesh_0007" file="assets/left_mirrored_optimized/left_hand_base_link_001.obj" scale="1 1 1" maxhullvert="-1" />
+    <mesh name="left_mesh_0008" file="assets/left_mirrored_optimized/left_hand_base_link_002.obj" scale="1 1 1" maxhullvert="-1" />
+    <mesh name="left_mesh_0009" file="assets/left_mirrored_optimized/left_hand_base_link_003.obj" scale="1 1 1" maxhullvert="-1" />
+    <mesh name="left_mesh_0010" file="assets/left_mirrored_optimized/left_hand_base_link_004.obj" scale="1 1 1" maxhullvert="-1" />
+    <mesh name="left_mesh_0011" file="assets/left_mirrored_optimized/left_hand_base_link_005.obj" scale="1 1 1" maxhullvert="-1" />
+    <mesh name="left_mesh_0012" file="assets/left_mirrored_optimized/left_hand_base_link_006.obj" scale="1 1 1" maxhullvert="-1" />
+    <mesh name="left_mesh_0013" file="assets/left_mirrored_optimized/left_hand_base_link_007.obj" scale="1 1 1" maxhullvert="-1" />
+    <mesh name="left_mesh_0014" file="assets/left_mirrored_optimized/left_hand_base_link_008.obj" scale="1 1 1" maxhullvert="-1" />
+    <mesh name="left_mesh_0015" file="assets/left_mirrored_optimized/left_hand_base_link_009.obj" scale="1 1 1" maxhullvert="-1" />
+    <mesh name="left_mesh_0016" file="assets/left_mirrored_optimized/left_hand_base_link_010.obj" scale="1 1 1" maxhullvert="-1" />
+    <mesh name="left_mesh_0017" file="assets/left_mirrored_optimized/left_hand_base_link_011.obj" scale="1 1 1" maxhullvert="-1" />
+    <mesh name="left_mesh_0018" file="assets/left_mirrored_optimized/left_hand_base_link_012.obj" scale="1 1 1" maxhullvert="-1" />
+    <mesh name="left_mesh_0019" file="assets/left_mirrored_optimized/left_hand_base_link_013.obj" scale="1 1 1" maxhullvert="-1" />
+    <mesh name="left_mesh_0020" file="assets/left_mirrored_optimized/left_hand_base_link_014.obj" scale="1 1 1" maxhullvert="-1" />
+    <mesh name="left_mesh_0021" file="assets/left_mirrored_optimized/left_hand_base_link_015.obj" scale="1 1 1" maxhullvert="-1" />
+    <mesh name="left_mesh_0022" file="assets/left_mirrored_optimized/left_hand_base_link_016.obj" scale="1 1 1" maxhullvert="-1" />
+    <mesh name="left_mesh_0023" file="assets/left_mirrored_optimized/left_hand_base_link_017.obj" scale="1 1 1" maxhullvert="-1" />
+    <mesh name="left_mesh_0024" file="assets/left_mirrored_optimized/left_hand_base_link_018.obj" scale="1 1 1" maxhullvert="-1" />
+    <mesh name="left_mesh_0025" file="assets/left_mirrored_optimized/left_hand_base_link_019.obj" scale="1 1 1" maxhullvert="-1" />
+    <mesh name="left_mesh_0026" file="assets/left_mirrored_optimized/left_hand_base_link_020.obj" scale="1 1 1" maxhullvert="-1" />
+    <mesh name="left_mesh_0027" file="assets/left_mirrored_optimized/left_hand_base_link_021.obj" scale="1 1 1" maxhullvert="-1" />
+    <mesh name="left_mesh_0028" file="assets/left_mirrored_optimized/left_hand_base_link_022.obj" scale="1 1 1" maxhullvert="-1" />
+    <mesh name="left_mesh_0029" file="assets/left_mirrored_optimized/left_hand_base_link_023.obj" scale="1 1 1" maxhullvert="-1" />
+    <mesh name="left_mesh_0030" file="assets/left_mirrored_optimized/left_hand_base_link_024.obj" scale="1 1 1" maxhullvert="-1" />
+    <mesh name="left_mesh_0031" file="assets/left_mirrored_optimized/left_hand_base_link_025.obj" scale="1 1 1" maxhullvert="-1" />
+    <mesh name="left_mesh_0032" file="assets/left_mirrored_optimized/left_hand_base_link_026.obj" scale="1 1 1" maxhullvert="-1" />
+    <mesh name="left_mesh_0033" file="assets/left_mirrored_optimized/left_hand_base_link_027.obj" scale="1 1 1" maxhullvert="-1" />
+    <mesh name="left_mesh_0034" file="assets/left_mirrored_optimized/left_hand_base_link_028.obj" scale="1 1 1" maxhullvert="-1" />
+    <mesh name="left_mesh_0035" file="assets/left_mirrored_optimized/left_hand_base_link_029.obj" scale="1 1 1" maxhullvert="-1" />
+    <mesh name="left_mesh_0036" file="assets/left_mirrored_optimized/left_hand_base_link_030.obj" scale="1 1 1" maxhullvert="-1" />
+    <mesh name="left_mesh_0037" file="assets/left_mirrored_optimized/left_hand_base_link_031.obj" scale="1 1 1" maxhullvert="-1" />
+    <mesh name="left_mesh_0038" file="assets/left_mirrored_optimized/left_hand_base_link_032.obj" scale="1 1 1" maxhullvert="-1" />
+    <mesh name="left_mesh_0039" file="assets/left_mirrored_optimized/left_hand_base_link_033.obj" scale="1 1 1" maxhullvert="-1" />
+    <mesh name="left_mesh_0040" file="assets/left_mirrored_optimized/left_hand_base_link_034.obj" scale="1 1 1" maxhullvert="-1" />
+    <mesh name="left_mesh_0041" file="assets/left_mirrored_optimized/left_hand_base_link_035.obj" scale="1 1 1" maxhullvert="-1" />
+    <mesh name="left_mesh_0042" file="assets/left_mirrored_optimized/left_hand_base_link_036.obj" scale="1 1 1" maxhullvert="-1" />
+    <mesh name="left_mesh_0043" file="assets/left_mirrored_optimized/left_hand_base_link_037.obj" scale="1 1 1" maxhullvert="-1" />
+    <mesh name="left_mesh_0044" file="assets/left_mirrored_optimized/left_hand_base_link_038.obj" scale="1 1 1" maxhullvert="-1" />
+    <mesh name="left_mesh_0045" file="assets/left_mirrored_optimized/left_hand_base_link_039.obj" scale="1 1 1" maxhullvert="-1" />
+    <mesh name="left_mesh_0046" file="assets/left_mirrored_optimized/left_hand_base_link_040.obj" scale="1 1 1" maxhullvert="-1" />
+    <mesh name="left_mesh_0047" file="assets/left_mirrored_optimized/left_hand_base_link_041.obj" scale="1 1 1" maxhullvert="-1" />
+    <mesh name="left_mesh_0048" file="assets/hand_visual/left_thumb_CMP_link.STL" scale="1 1 1" maxhullvert="-1" />
+    <mesh name="left_mesh_0049" file="assets/left_mirrored_optimized/left_thumb_CMP_Link_000.obj" scale="1 1 1" maxhullvert="-1" />
+    <mesh name="left_mesh_0050" file="assets/left_mirrored_optimized/left_thumb_CMP_Link_001.obj" scale="1 1 1" maxhullvert="-1" />
+    <mesh name="left_mesh_0051" file="assets/left_mirrored_optimized/left_thumb_CMP_Link_002.obj" scale="1 1 1" maxhullvert="-1" />
+    <mesh name="left_mesh_0052" file="assets/left_mirrored_optimized/left_thumb_CMP_Link_003.obj" scale="1 1 1" maxhullvert="-1" />
+    <mesh name="left_mesh_0053" file="assets/left_mirrored_optimized/left_thumb_CMP_Link_004.obj" scale="1 1 1" maxhullvert="-1" />
+    <mesh name="left_mesh_0054" file="assets/hand_visual/left_thumb_CMR_link.STL" scale="1 1 1" maxhullvert="-1" />
+    <mesh name="left_mesh_0055" file="assets/left_mirrored_optimized/left_thumb_CMR_Link_000.obj" scale="1 1 1" maxhullvert="-1" />
+    <mesh name="left_mesh_0056" file="assets/left_mirrored_optimized/left_thumb_CMR_Link_001.obj" scale="1 1 1" maxhullvert="-1" />
+    <mesh name="left_mesh_0057" file="assets/left_mirrored_optimized/left_thumb_CMR_Link_002.obj" scale="1 1 1" maxhullvert="-1" />
+    <mesh name="left_mesh_0058" file="assets/hand_visual/left_thumb_MCP_link.STL" scale="1 1 1" maxhullvert="-1" />
+    <mesh name="left_mesh_0059" file="assets/hand_visual/left_thumb_MCP_rubber_link.STL" scale="1 1 1" maxhullvert="-1" />
+    <mesh name="left_mesh_0060" file="assets/hand_visual/left_thumb_MCP_touch_link.STL" scale="1 1 1" maxhullvert="-1" />
+    <mesh name="left_mesh_0061" file="assets/left_mirrored_optimized/left_thumb_MCP_Link_000.obj" scale="1 1 1" maxhullvert="-1" />
+    <mesh name="left_mesh_0062" file="assets/left_mirrored_optimized/left_thumb_MCP_Link_001.obj" scale="1 1 1" maxhullvert="-1" />
+    <mesh name="left_mesh_0063" file="assets/left_mirrored_optimized/left_thumb_MCP_Link_002.obj" scale="1 1 1" maxhullvert="-1" />
+    <mesh name="left_mesh_0064" file="assets/hand_visual/left_thumb_PIP_link.STL" scale="1 1 1" maxhullvert="-1" />
+    <mesh name="left_mesh_0065" file="assets/hand_visual/left_thumb_PIP_rubber_link.STL" scale="1 1 1" maxhullvert="-1" />
+    <mesh name="left_mesh_0066" file="assets/hand_visual/left_thumb_PIP_touch_link.STL" scale="1 1 1" maxhullvert="-1" />
+    <mesh name="left_mesh_0067" file="assets/left_mirrored_optimized/left_thumb_PIP_Link_000.obj" scale="1 1 1" maxhullvert="-1" />
+    <mesh name="left_mesh_0068" file="assets/left_mirrored_optimized/left_thumb_PIP_Link_001.obj" scale="1 1 1" maxhullvert="-1" />
+    <mesh name="left_mesh_0069" file="assets/left_mirrored_optimized/left_thumb_PIP_Link_002.obj" scale="1 1 1" maxhullvert="-1" />
+    <mesh name="left_mesh_0070" file="assets/left_mirrored_optimized/left_thumb_PIP_Link_003.obj" scale="1 1 1" maxhullvert="-1" />
+    <mesh name="left_mesh_0071" file="assets/left_mirrored_optimized/left_thumb_PIP_Link_004.obj" scale="1 1 1" maxhullvert="-1" />
+    <mesh name="left_mesh_0072" file="assets/left_mirrored_optimized/left_thumb_PIP_Link_005.obj" scale="1 1 1" maxhullvert="-1" />
+    <mesh name="left_mesh_0073" file="assets/left_mirrored_optimized/left_thumb_PIP_Link_006.obj" scale="1 1 1" maxhullvert="-1" />
+    <mesh name="left_mesh_0074" file="assets/left_mirrored_optimized/left_thumb_PIP_Link_007.obj" scale="1 1 1" maxhullvert="-1" />
+    <mesh name="left_mesh_0075" file="assets/left_mirrored_optimized/left_thumb_PIP_Link_008.obj" scale="1 1 1" maxhullvert="-1" />
+    <mesh name="left_mesh_0076" file="assets/left_mirrored_optimized/left_thumb_PIP_Link_009.obj" scale="1 1 1" maxhullvert="-1" />
+    <mesh name="left_mesh_0077" file="assets/left_mirrored_optimized/left_thumb_PIP_Link_010.obj" scale="1 1 1" maxhullvert="-1" />
+    <mesh name="left_mesh_0078" file="assets/left_mirrored_optimized/left_thumb_PIP_Link_011.obj" scale="1 1 1" maxhullvert="-1" />
+    <mesh name="left_mesh_0079" file="assets/hand_visual/left_thumb_DIP_link__revo3_silicone_2162u_approx.stl" scale="1 1 1" maxhullvert="-1" />
+    <mesh name="left_mesh_0080" file="assets/hand_visual/left_thumb_DIP_link__revo3_polished_aluminum.stl" scale="1 1 1" maxhullvert="-1" />
+    <mesh name="left_mesh_0081" file="assets/hand_visual/left_thumb_DIP_rubber_link.STL" scale="1 1 1" maxhullvert="-1" />
+    <mesh name="left_mesh_0082" file="assets/left_mirrored_optimized/left_thumb_DIP_Link_000.obj" scale="1 1 1" maxhullvert="-1" />
+    <mesh name="left_mesh_0083" file="assets/left_mirrored_optimized/left_thumb_DIP_Link_001.obj" scale="1 1 1" maxhullvert="-1" />
+    <mesh name="left_mesh_0084" file="assets/left_mirrored_optimized/left_thumb_DIP_Link_002.obj" scale="1 1 1" maxhullvert="-1" />
+    <mesh name="left_mesh_0085" file="assets/left_mirrored_optimized/left_thumb_DIP_Link_003.obj" scale="1 1 1" maxhullvert="-1" />
+    <mesh name="left_mesh_0086" file="assets/left_mirrored_optimized/left_thumb_DIP_Link_004.obj" scale="1 1 1" maxhullvert="-1" />
+    <mesh name="left_mesh_0087" file="assets/left_mirrored_optimized/left_thumb_DIP_Link_005.obj" scale="1 1 1" maxhullvert="-1" />
+    <mesh name="left_mesh_0088" file="assets/left_mirrored_optimized/left_thumb_DIP_Link_006.obj" scale="1 1 1" maxhullvert="-1" />
+    <mesh name="left_mesh_0089" file="assets/hand_visual/left_index_MPR_link.STL" scale="1 1 1" maxhullvert="-1" />
+    <mesh name="left_mesh_0090" file="assets/left_mirrored_optimized/left_index_MPR_Link_000.obj" scale="1 1 1" maxhullvert="-1" />
+    <mesh name="left_mesh_0091" file="assets/left_mirrored_optimized/left_index_MPR_Link_001.obj" scale="1 1 1" maxhullvert="-1" />
+    <mesh name="left_mesh_0092" file="assets/hand_visual/left_index_MCP_link.STL" scale="1 1 1" maxhullvert="-1" />
+    <mesh name="left_mesh_0093" file="assets/hand_visual/left_index_MCP_rubber_link.STL" scale="1 1 1" maxhullvert="-1" />
+    <mesh name="left_mesh_0094" file="assets/hand_visual/left_index_MCP_touch_link.STL" scale="1 1 1" maxhullvert="-1" />
+    <mesh name="left_mesh_0095" file="assets/left_mirrored_optimized/left_index_MCP_Link_000.obj" scale="1 1 1" maxhullvert="-1" />
+    <mesh name="left_mesh_0096" file="assets/left_mirrored_optimized/left_index_MCP_Link_001.obj" scale="1 1 1" maxhullvert="-1" />
+    <mesh name="left_mesh_0097" file="assets/left_mirrored_optimized/left_index_MCP_Link_002.obj" scale="1 1 1" maxhullvert="-1" />
+    <mesh name="left_mesh_0098" file="assets/hand_visual/left_index_PIP_link.STL" scale="1 1 1" maxhullvert="-1" />
+    <mesh name="left_mesh_0099" file="assets/hand_visual/left_index_PIP_rubber_link.STL" scale="1 1 1" maxhullvert="-1" />
+    <mesh name="left_mesh_0100" file="assets/hand_visual/left_index_PIP_touch_link.STL" scale="1 1 1" maxhullvert="-1" />
+    <mesh name="left_mesh_0101" file="assets/left_mirrored_optimized/left_index_PIP_Link_000.obj" scale="1 1 1" maxhullvert="-1" />
+    <mesh name="left_mesh_0102" file="assets/left_mirrored_optimized/left_index_PIP_Link_001.obj" scale="1 1 1" maxhullvert="-1" />
+    <mesh name="left_mesh_0103" file="assets/left_mirrored_optimized/left_index_PIP_Link_002.obj" scale="1 1 1" maxhullvert="-1" />
+    <mesh name="left_mesh_0104" file="assets/left_mirrored_optimized/left_index_PIP_Link_003.obj" scale="1 1 1" maxhullvert="-1" />
+    <mesh name="left_mesh_0105" file="assets/left_mirrored_optimized/left_index_PIP_Link_004.obj" scale="1 1 1" maxhullvert="-1" />
+    <mesh name="left_mesh_0106" file="assets/left_mirrored_optimized/left_index_PIP_Link_005.obj" scale="1 1 1" maxhullvert="-1" />
+    <mesh name="left_mesh_0107" file="assets/left_mirrored_optimized/left_index_PIP_Link_006.obj" scale="1 1 1" maxhullvert="-1" />
+    <mesh name="left_mesh_0108" file="assets/hand_visual/left_index_DIP_link__revo3_silicone_2162u_approx.stl" scale="1 1 1" maxhullvert="-1" />
+    <mesh name="left_mesh_0109" file="assets/hand_visual/left_index_DIP_link__revo3_polished_aluminum.stl" scale="1 1 1" maxhullvert="-1" />
+    <mesh name="left_mesh_0110" file="assets/hand_visual/left_index_DIP_rubber_link.STL" scale="1 1 1" maxhullvert="-1" />
+    <mesh name="left_mesh_0111" file="assets/left_mirrored_optimized/left_index_DIP_Link_000.obj" scale="1 1 1" maxhullvert="-1" />
+    <mesh name="left_mesh_0112" file="assets/left_mirrored_optimized/left_index_DIP_Link_001.obj" scale="1 1 1" maxhullvert="-1" />
+    <mesh name="left_mesh_0113" file="assets/left_mirrored_optimized/left_index_DIP_Link_002.obj" scale="1 1 1" maxhullvert="-1" />
+    <mesh name="left_mesh_0114" file="assets/left_mirrored_optimized/left_index_DIP_Link_003.obj" scale="1 1 1" maxhullvert="-1" />
+    <mesh name="left_mesh_0115" file="assets/left_mirrored_optimized/left_index_DIP_Link_004.obj" scale="1 1 1" maxhullvert="-1" />
+    <mesh name="left_mesh_0116" file="assets/left_mirrored_optimized/left_index_DIP_Link_005.obj" scale="1 1 1" maxhullvert="-1" />
+    <mesh name="left_mesh_0117" file="assets/hand_visual/left_middle_MPR_link.STL" scale="1 1 1" maxhullvert="-1" />
+    <mesh name="left_mesh_0118" file="assets/left_mirrored_optimized/left_middle_MPR_Link_000.obj" scale="1 1 1" maxhullvert="-1" />
+    <mesh name="left_mesh_0119" file="assets/left_mirrored_optimized/left_middle_MPR_Link_001.obj" scale="1 1 1" maxhullvert="-1" />
+    <mesh name="left_mesh_0120" file="assets/hand_visual/left_middle_MCP_link.STL" scale="1 1 1" maxhullvert="-1" />
+    <mesh name="left_mesh_0121" file="assets/hand_visual/left_middle_MCP_rubber_link.STL" scale="1 1 1" maxhullvert="-1" />
+    <mesh name="left_mesh_0122" file="assets/hand_visual/left_middle_MCP_touch_link.STL" scale="1 1 1" maxhullvert="-1" />
+    <mesh name="left_mesh_0123" file="assets/left_mirrored_optimized/left_middle_MCP_Link_000.obj" scale="1 1 1" maxhullvert="-1" />
+    <mesh name="left_mesh_0124" file="assets/left_mirrored_optimized/left_middle_MCP_Link_001.obj" scale="1 1 1" maxhullvert="-1" />
+    <mesh name="left_mesh_0125" file="assets/left_mirrored_optimized/left_middle_MCP_Link_002.obj" scale="1 1 1" maxhullvert="-1" />
+    <mesh name="left_mesh_0126" file="assets/hand_visual/left_middle_PIP_link.STL" scale="1 1 1" maxhullvert="-1" />
+    <mesh name="left_mesh_0127" file="assets/hand_visual/left_middle_PIP_rubber_link.STL" scale="1 1 1" maxhullvert="-1" />
+    <mesh name="left_mesh_0128" file="assets/hand_visual/left_middle_PIP_touch_link.STL" scale="1 1 1" maxhullvert="-1" />
+    <mesh name="left_mesh_0129" file="assets/left_mirrored_optimized/left_middle_PIP_Link_000.obj" scale="1 1 1" maxhullvert="-1" />
+    <mesh name="left_mesh_0130" file="assets/left_mirrored_optimized/left_middle_PIP_Link_001.obj" scale="1 1 1" maxhullvert="-1" />
+    <mesh name="left_mesh_0131" file="assets/left_mirrored_optimized/left_middle_PIP_Link_002.obj" scale="1 1 1" maxhullvert="-1" />
+    <mesh name="left_mesh_0132" file="assets/left_mirrored_optimized/left_middle_PIP_Link_003.obj" scale="1 1 1" maxhullvert="-1" />
+    <mesh name="left_mesh_0133" file="assets/left_mirrored_optimized/left_middle_PIP_Link_004.obj" scale="1 1 1" maxhullvert="-1" />
+    <mesh name="left_mesh_0134" file="assets/left_mirrored_optimized/left_middle_PIP_Link_005.obj" scale="1 1 1" maxhullvert="-1" />
+    <mesh name="left_mesh_0135" file="assets/left_mirrored_optimized/left_middle_PIP_Link_006.obj" scale="1 1 1" maxhullvert="-1" />
+    <mesh name="left_mesh_0136" file="assets/hand_visual/left_middle_DIP_link__revo3_silicone_2162u_approx.stl" scale="1 1 1" maxhullvert="-1" />
+    <mesh name="left_mesh_0137" file="assets/hand_visual/left_middle_DIP_link__revo3_polished_aluminum.stl" scale="1 1 1" maxhullvert="-1" />
+    <mesh name="left_mesh_0138" file="assets/hand_visual/left_middle_DIP_rubber_link.STL" scale="1 1 1" maxhullvert="-1" />
+    <mesh name="left_mesh_0139" file="assets/left_mirrored_optimized/left_middle_DIP_Link_000.obj" scale="1 1 1" maxhullvert="-1" />
+    <mesh name="left_mesh_0140" file="assets/left_mirrored_optimized/left_middle_DIP_Link_001.obj" scale="1 1 1" maxhullvert="-1" />
+    <mesh name="left_mesh_0141" file="assets/left_mirrored_optimized/left_middle_DIP_Link_002.obj" scale="1 1 1" maxhullvert="-1" />
+    <mesh name="left_mesh_0142" file="assets/left_mirrored_optimized/left_middle_DIP_Link_003.obj" scale="1 1 1" maxhullvert="-1" />
+    <mesh name="left_mesh_0143" file="assets/left_mirrored_optimized/left_middle_DIP_Link_004.obj" scale="1 1 1" maxhullvert="-1" />
+    <mesh name="left_mesh_0144" file="assets/left_mirrored_optimized/left_middle_DIP_Link_005.obj" scale="1 1 1" maxhullvert="-1" />
+    <mesh name="left_mesh_0145" file="assets/hand_visual/left_ring_MPR_link.STL" scale="1 1 1" maxhullvert="-1" />
+    <mesh name="left_mesh_0146" file="assets/left_mirrored_optimized/left_ring_MPR_Link_000.obj" scale="1 1 1" maxhullvert="-1" />
+    <mesh name="left_mesh_0147" file="assets/left_mirrored_optimized/left_ring_MPR_Link_001.obj" scale="1 1 1" maxhullvert="-1" />
+    <mesh name="left_mesh_0148" file="assets/hand_visual/left_ring_MCP_link.STL" scale="1 1 1" maxhullvert="-1" />
+    <mesh name="left_mesh_0149" file="assets/hand_visual/left_ring_MCP_rubber_link.STL" scale="1 1 1" maxhullvert="-1" />
+    <mesh name="left_mesh_0150" file="assets/hand_visual/left_ring_MCP_touch_link.STL" scale="1 1 1" maxhullvert="-1" />
+    <mesh name="left_mesh_0151" file="assets/left_mirrored_optimized/left_ring_MCP_Link_000.obj" scale="1 1 1" maxhullvert="-1" />
+    <mesh name="left_mesh_0152" file="assets/left_mirrored_optimized/left_ring_MCP_Link_001.obj" scale="1 1 1" maxhullvert="-1" />
+    <mesh name="left_mesh_0153" file="assets/left_mirrored_optimized/left_ring_MCP_Link_002.obj" scale="1 1 1" maxhullvert="-1" />
+    <mesh name="left_mesh_0154" file="assets/hand_visual/left_ring_PIP_link.STL" scale="1 1 1" maxhullvert="-1" />
+    <mesh name="left_mesh_0155" file="assets/hand_visual/left_ring_PIP_rubber_link.STL" scale="1 1 1" maxhullvert="-1" />
+    <mesh name="left_mesh_0156" file="assets/hand_visual/left_ring_PIP_touch_link.STL" scale="1 1 1" maxhullvert="-1" />
+    <mesh name="left_mesh_0157" file="assets/left_mirrored_optimized/left_ring_PIP_Link_000.obj" scale="1 1 1" maxhullvert="-1" />
+    <mesh name="left_mesh_0158" file="assets/left_mirrored_optimized/left_ring_PIP_Link_001.obj" scale="1 1 1" maxhullvert="-1" />
+    <mesh name="left_mesh_0159" file="assets/left_mirrored_optimized/left_ring_PIP_Link_002.obj" scale="1 1 1" maxhullvert="-1" />
+    <mesh name="left_mesh_0160" file="assets/left_mirrored_optimized/left_ring_PIP_Link_003.obj" scale="1 1 1" maxhullvert="-1" />
+    <mesh name="left_mesh_0161" file="assets/left_mirrored_optimized/left_ring_PIP_Link_004.obj" scale="1 1 1" maxhullvert="-1" />
+    <mesh name="left_mesh_0162" file="assets/left_mirrored_optimized/left_ring_PIP_Link_005.obj" scale="1 1 1" maxhullvert="-1" />
+    <mesh name="left_mesh_0163" file="assets/left_mirrored_optimized/left_ring_PIP_Link_006.obj" scale="1 1 1" maxhullvert="-1" />
+    <mesh name="left_mesh_0164" file="assets/hand_visual/left_ring_DIP_link__revo3_silicone_2162u_approx.stl" scale="1 1 1" maxhullvert="-1" />
+    <mesh name="left_mesh_0165" file="assets/hand_visual/left_ring_DIP_link__revo3_polished_aluminum.stl" scale="1 1 1" maxhullvert="-1" />
+    <mesh name="left_mesh_0166" file="assets/hand_visual/left_ring_DIP_rubber_link.STL" scale="1 1 1" maxhullvert="-1" />
+    <mesh name="left_mesh_0167" file="assets/left_mirrored_optimized/left_ring_DIP_Link_000.obj" scale="1 1 1" maxhullvert="-1" />
+    <mesh name="left_mesh_0168" file="assets/left_mirrored_optimized/left_ring_DIP_Link_001.obj" scale="1 1 1" maxhullvert="-1" />
+    <mesh name="left_mesh_0169" file="assets/left_mirrored_optimized/left_ring_DIP_Link_002.obj" scale="1 1 1" maxhullvert="-1" />
+    <mesh name="left_mesh_0170" file="assets/left_mirrored_optimized/left_ring_DIP_Link_003.obj" scale="1 1 1" maxhullvert="-1" />
+    <mesh name="left_mesh_0171" file="assets/left_mirrored_optimized/left_ring_DIP_Link_004.obj" scale="1 1 1" maxhullvert="-1" />
+    <mesh name="left_mesh_0172" file="assets/left_mirrored_optimized/left_ring_DIP_Link_005.obj" scale="1 1 1" maxhullvert="-1" />
+    <mesh name="left_mesh_0173" file="assets/hand_visual/left_little_MPR_link.STL" scale="1 1 1" maxhullvert="-1" />
+    <mesh name="left_mesh_0174" file="assets/left_mirrored_optimized/left_little_MPR_Link_000.obj" scale="1 1 1" maxhullvert="-1" />
+    <mesh name="left_mesh_0175" file="assets/left_mirrored_optimized/left_little_MPR_Link_001.obj" scale="1 1 1" maxhullvert="-1" />
+    <mesh name="left_mesh_0176" file="assets/hand_visual/left_little_MCP_link.STL" scale="1 1 1" maxhullvert="-1" />
+    <mesh name="left_mesh_0177" file="assets/hand_visual/left_little_MCP_rubber_link.STL" scale="1 1 1" maxhullvert="-1" />
+    <mesh name="left_mesh_0178" file="assets/hand_visual/left_little_MCP_touch_link.STL" scale="1 1 1" maxhullvert="-1" />
+    <mesh name="left_mesh_0179" file="assets/left_mirrored_optimized/left_little_MCP_Link_000.obj" scale="1 1 1" maxhullvert="-1" />
+    <mesh name="left_mesh_0180" file="assets/left_mirrored_optimized/left_little_MCP_Link_001.obj" scale="1 1 1" maxhullvert="-1" />
+    <mesh name="left_mesh_0181" file="assets/left_mirrored_optimized/left_little_MCP_Link_002.obj" scale="1 1 1" maxhullvert="-1" />
+    <mesh name="left_mesh_0182" file="assets/hand_visual/left_little_PIP_link.STL" scale="1 1 1" maxhullvert="-1" />
+    <mesh name="left_mesh_0183" file="assets/hand_visual/left_little_PIP_rubber_link.STL" scale="1 1 1" maxhullvert="-1" />
+    <mesh name="left_mesh_0184" file="assets/hand_visual/left_little_PIP_touch_link.STL" scale="1 1 1" maxhullvert="-1" />
+    <mesh name="left_mesh_0185" file="assets/left_mirrored_optimized/left_little_PIP_Link_000.obj" scale="1 1 1" maxhullvert="-1" />
+    <mesh name="left_mesh_0186" file="assets/left_mirrored_optimized/left_little_PIP_Link_001.obj" scale="1 1 1" maxhullvert="-1" />
+    <mesh name="left_mesh_0187" file="assets/left_mirrored_optimized/left_little_PIP_Link_002.obj" scale="1 1 1" maxhullvert="-1" />
+    <mesh name="left_mesh_0188" file="assets/left_mirrored_optimized/left_little_PIP_Link_003.obj" scale="1 1 1" maxhullvert="-1" />
+    <mesh name="left_mesh_0189" file="assets/left_mirrored_optimized/left_little_PIP_Link_004.obj" scale="1 1 1" maxhullvert="-1" />
+    <mesh name="left_mesh_0190" file="assets/left_mirrored_optimized/left_little_PIP_Link_005.obj" scale="1 1 1" maxhullvert="-1" />
+    <mesh name="left_mesh_0191" file="assets/left_mirrored_optimized/left_little_PIP_Link_006.obj" scale="1 1 1" maxhullvert="-1" />
+    <mesh name="left_mesh_0192" file="assets/hand_visual/left_little_DIP_link__revo3_silicone_2162u_approx.stl" scale="1 1 1" maxhullvert="-1" />
+    <mesh name="left_mesh_0193" file="assets/hand_visual/left_little_DIP_link__revo3_polished_aluminum.stl" scale="1 1 1" maxhullvert="-1" />
+    <mesh name="left_mesh_0194" file="assets/hand_visual/left_little_DIP_rubber_link.STL" scale="1 1 1" maxhullvert="-1" />
+    <mesh name="left_mesh_0195" file="assets/left_mirrored_optimized/left_little_DIP_Link_000.obj" scale="1 1 1" maxhullvert="-1" />
+    <mesh name="left_mesh_0196" file="assets/left_mirrored_optimized/left_little_DIP_Link_001.obj" scale="1 1 1" maxhullvert="-1" />
+    <mesh name="left_mesh_0197" file="assets/left_mirrored_optimized/left_little_DIP_Link_002.obj" scale="1 1 1" maxhullvert="-1" />
+    <mesh name="left_mesh_0198" file="assets/left_mirrored_optimized/left_little_DIP_Link_003.obj" scale="1 1 1" maxhullvert="-1" />
+    <mesh name="left_mesh_0199" file="assets/left_mirrored_optimized/left_little_DIP_Link_004.obj" scale="1 1 1" maxhullvert="-1" />
+    <mesh name="left_mesh_0200" file="assets/left_mirrored_optimized/left_little_DIP_Link_005.obj" scale="1 1 1" maxhullvert="-1" />
+  </asset>
+  <worldbody>
+    <body name="left_hand_base_link" pos="0 0 0" quat="1 0 0 0">
+      <inertial mass="0.462" pos="-0.00143242 0.0030050400000000001 0.03174006" fullinertia="0.00068955999999999998 0.00052165999999999996 0.00038263000000000001 2.0600000000000002e-06 1.6739999999999999e-05 -1.226e-05" />
+      <site name="left_wrist_tag" pos="0 0 0" quat="1 0 0 0" size=".001" rgba="0 0 0 0" />
+      <geom name="left_hand_base_link_visual_000_000" type="mesh" mesh="left_mesh_0000" pos="0 0 0" quat="1 0 0 0" rgba="0.71999999999999997 0.73999999999999999 0.78000000000000003 1" group="1" contype="0" conaffinity="0" />
+      <geom name="left_hand_base_link_visual_001_000" type="mesh" mesh="left_mesh_0001" pos="0 0 0" quat="1 0 0 0" rgba="1 1 1 1" group="1" contype="0" conaffinity="0" />
+      <geom name="left_hand_base_link_visual_002_000" type="mesh" mesh="left_mesh_0002" pos="0 0 0" quat="1 0 0 0" rgba="0.93999999999999995 0.94999999999999996 0.96999999999999997 1" group="1" contype="0" conaffinity="0" />
+      <geom name="left_hand_base_link_visual_003_000" type="mesh" mesh="left_mesh_0003" pos="0 0 0" quat="1 0 0 0" rgba="0.71999999999999997 0.73999999999999999 0.78000000000000003 1" group="1" contype="0" conaffinity="0" />
+      <geom name="left_hand_base_link_visual_004_000" type="mesh" mesh="left_mesh_0004" pos="0 0 0" quat="1 0 0 0" rgba="0.59999999999999998 0.60999999999999999 0.67000000000000004 1" group="1" contype="0" conaffinity="0" />
+      <geom name="left_hand_base_link_visual_005_000" type="mesh" mesh="left_mesh_0005" pos="0 0 0" quat="1 0 0 0" rgba="0.59999999999999998 0.60999999999999999 0.67000000000000004 1" group="1" contype="0" conaffinity="0" />
+      <geom name="left_hand_base_link_collision_000_000" type="mesh" mesh="left_mesh_0006" pos="0 0 0" quat="1 0 0 0" rgba="0.71999999999999997 0.73999999999999999 0.76000000000000001 1" group="3" contype="2" conaffinity="3" friction="1 .005 .0001" condim="3" solref=".003 1" solimp=".95 .99 .001 .5 2" />
+      <geom name="left_hand_base_link_collision_000_001" type="mesh" mesh="left_mesh_0007" pos="0 0 0" quat="1 0 0 0" rgba="0.71999999999999997 0.73999999999999999 0.76000000000000001 1" group="3" contype="2" conaffinity="3" friction="1 .005 .0001" condim="3" solref=".003 1" solimp=".95 .99 .001 .5 2" />
+      <geom name="left_hand_base_link_collision_000_002" type="mesh" mesh="left_mesh_0008" pos="0 0 0" quat="1 0 0 0" rgba="0.71999999999999997 0.73999999999999999 0.76000000000000001 1" group="3" contype="2" conaffinity="3" friction="1 .005 .0001" condim="3" solref=".003 1" solimp=".95 .99 .001 .5 2" />
+      <geom name="left_hand_base_link_collision_000_003" type="mesh" mesh="left_mesh_0009" pos="0 0 0" quat="1 0 0 0" rgba="0.71999999999999997 0.73999999999999999 0.76000000000000001 1" group="3" contype="2" conaffinity="3" friction="1 .005 .0001" condim="3" solref=".003 1" solimp=".95 .99 .001 .5 2" />
+      <geom name="left_hand_base_link_collision_000_004" type="mesh" mesh="left_mesh_0010" pos="0 0 0" quat="1 0 0 0" rgba="0.71999999999999997 0.73999999999999999 0.76000000000000001 1" group="3" contype="2" conaffinity="3" friction="1 .005 .0001" condim="3" solref=".003 1" solimp=".95 .99 .001 .5 2" />
+      <geom name="left_hand_base_link_collision_000_005" type="mesh" mesh="left_mesh_0011" pos="0 0 0" quat="1 0 0 0" rgba="0.71999999999999997 0.73999999999999999 0.76000000000000001 1" group="3" contype="2" conaffinity="3" friction="1 .005 .0001" condim="3" solref=".003 1" solimp=".95 .99 .001 .5 2" />
+      <geom name="left_hand_base_link_collision_000_006" type="mesh" mesh="left_mesh_0012" pos="0 0 0" quat="1 0 0 0" rgba="0.71999999999999997 0.73999999999999999 0.76000000000000001 1" group="3" contype="2" conaffinity="3" friction="1 .005 .0001" condim="3" solref=".003 1" solimp=".95 .99 .001 .5 2" />
+      <geom name="left_hand_base_link_collision_000_007" type="mesh" mesh="left_mesh_0013" pos="0 0 0" quat="1 0 0 0" rgba="0.71999999999999997 0.73999999999999999 0.76000000000000001 1" group="3" contype="2" conaffinity="3" friction="1 .005 .0001" condim="3" solref=".003 1" solimp=".95 .99 .001 .5 2" />
+      <geom name="left_hand_base_link_collision_000_008" type="mesh" mesh="left_mesh_0014" pos="0 0 0" quat="1 0 0 0" rgba="0.71999999999999997 0.73999999999999999 0.76000000000000001 1" group="3" contype="2" conaffinity="3" friction="1 .005 .0001" condim="3" solref=".003 1" solimp=".95 .99 .001 .5 2" />
+      <geom name="left_hand_base_link_collision_000_009" type="mesh" mesh="left_mesh_0015" pos="0 0 0" quat="1 0 0 0" rgba="0.71999999999999997 0.73999999999999999 0.76000000000000001 1" group="3" contype="2" conaffinity="3" friction="1 .005 .0001" condim="3" solref=".003 1" solimp=".95 .99 .001 .5 2" />
+      <geom name="left_hand_base_link_collision_000_010" type="mesh" mesh="left_mesh_0016" pos="0 0 0" quat="1 0 0 0" rgba="0.71999999999999997 0.73999999999999999 0.76000000000000001 1" group="3" contype="2" conaffinity="3" friction="1 .005 .0001" condim="3" solref=".003 1" solimp=".95 .99 .001 .5 2" />
+      <geom name="left_hand_base_link_collision_000_011" type="mesh" mesh="left_mesh_0017" pos="0 0 0" quat="1 0 0 0" rgba="0.71999999999999997 0.73999999999999999 0.76000000000000001 1" group="3" contype="2" conaffinity="3" friction="1 .005 .0001" condim="3" solref=".003 1" solimp=".95 .99 .001 .5 2" />
+      <geom name="left_hand_base_link_collision_000_012" type="mesh" mesh="left_mesh_0018" pos="0 0 0" quat="1 0 0 0" rgba="0.71999999999999997 0.73999999999999999 0.76000000000000001 1" group="3" contype="2" conaffinity="3" friction="1 .005 .0001" condim="3" solref=".003 1" solimp=".95 .99 .001 .5 2" />
+      <geom name="left_hand_base_link_collision_000_013" type="mesh" mesh="left_mesh_0019" pos="0 0 0" quat="1 0 0 0" rgba="0.71999999999999997 0.73999999999999999 0.76000000000000001 1" group="3" contype="2" conaffinity="3" friction="1 .005 .0001" condim="3" solref=".003 1" solimp=".95 .99 .001 .5 2" />
+      <geom name="left_hand_base_link_collision_000_014" type="mesh" mesh="left_mesh_0020" pos="0 0 0" quat="1 0 0 0" rgba="0.71999999999999997 0.73999999999999999 0.76000000000000001 1" group="3" contype="2" conaffinity="3" friction="1 .005 .0001" condim="3" solref=".003 1" solimp=".95 .99 .001 .5 2" />
+      <geom name="left_hand_base_link_collision_000_015" type="mesh" mesh="left_mesh_0021" pos="0 0 0" quat="1 0 0 0" rgba="0.71999999999999997 0.73999999999999999 0.76000000000000001 1" group="3" contype="2" conaffinity="3" friction="1 .005 .0001" condim="3" solref=".003 1" solimp=".95 .99 .001 .5 2" />
+      <geom name="left_hand_base_link_collision_000_016" type="mesh" mesh="left_mesh_0022" pos="0 0 0" quat="1 0 0 0" rgba="0.71999999999999997 0.73999999999999999 0.76000000000000001 1" group="3" contype="2" conaffinity="3" friction="1 .005 .0001" condim="3" solref=".003 1" solimp=".95 .99 .001 .5 2" />
+      <geom name="left_hand_base_link_collision_000_017" type="mesh" mesh="left_mesh_0023" pos="0 0 0" quat="1 0 0 0" rgba="0.71999999999999997 0.73999999999999999 0.76000000000000001 1" group="3" contype="2" conaffinity="3" friction="1 .005 .0001" condim="3" solref=".003 1" solimp=".95 .99 .001 .5 2" />
+      <geom name="left_hand_base_link_collision_000_018" type="mesh" mesh="left_mesh_0024" pos="0 0 0" quat="1 0 0 0" rgba="0.71999999999999997 0.73999999999999999 0.76000000000000001 1" group="3" contype="2" conaffinity="3" friction="1 .005 .0001" condim="3" solref=".003 1" solimp=".95 .99 .001 .5 2" />
+      <geom name="left_hand_base_link_collision_000_019" type="mesh" mesh="left_mesh_0025" pos="0 0 0" quat="1 0 0 0" rgba="0.71999999999999997 0.73999999999999999 0.76000000000000001 1" group="3" contype="2" conaffinity="3" friction="1 .005 .0001" condim="3" solref=".003 1" solimp=".95 .99 .001 .5 2" />
+      <geom name="left_hand_base_link_collision_000_020" type="mesh" mesh="left_mesh_0026" pos="0 0 0" quat="1 0 0 0" rgba="0.71999999999999997 0.73999999999999999 0.76000000000000001 1" group="3" contype="2" conaffinity="3" friction="1 .005 .0001" condim="3" solref=".003 1" solimp=".95 .99 .001 .5 2" />
+      <geom name="left_hand_base_link_collision_000_021" type="mesh" mesh="left_mesh_0027" pos="0 0 0" quat="1 0 0 0" rgba="0.71999999999999997 0.73999999999999999 0.76000000000000001 1" group="3" contype="2" conaffinity="3" friction="1 .005 .0001" condim="3" solref=".003 1" solimp=".95 .99 .001 .5 2" />
+      <geom name="left_hand_base_link_collision_000_022" type="mesh" mesh="left_mesh_0028" pos="0 0 0" quat="1 0 0 0" rgba="0.71999999999999997 0.73999999999999999 0.76000000000000001 1" group="3" contype="2" conaffinity="3" friction="1 .005 .0001" condim="3" solref=".003 1" solimp=".95 .99 .001 .5 2" />
+      <geom name="left_hand_base_link_collision_000_023" type="mesh" mesh="left_mesh_0029" pos="0 0 0" quat="1 0 0 0" rgba="0.71999999999999997 0.73999999999999999 0.76000000000000001 1" group="3" contype="2" conaffinity="3" friction="1 .005 .0001" condim="3" solref=".003 1" solimp=".95 .99 .001 .5 2" />
+      <geom name="left_hand_base_link_collision_000_024" type="mesh" mesh="left_mesh_0030" pos="0 0 0" quat="1 0 0 0" rgba="0.71999999999999997 0.73999999999999999 0.76000000000000001 1" group="3" contype="2" conaffinity="3" friction="1 .005 .0001" condim="3" solref=".003 1" solimp=".95 .99 .001 .5 2" />
+      <geom name="left_hand_base_link_collision_000_025" type="mesh" mesh="left_mesh_0031" pos="0 0 0" quat="1 0 0 0" rgba="0.71999999999999997 0.73999999999999999 0.76000000000000001 1" group="3" contype="2" conaffinity="3" friction="1 .005 .0001" condim="3" solref=".003 1" solimp=".95 .99 .001 .5 2" />
+      <geom name="left_hand_base_link_collision_000_026" type="mesh" mesh="left_mesh_0032" pos="0 0 0" quat="1 0 0 0" rgba="0.71999999999999997 0.73999999999999999 0.76000000000000001 1" group="3" contype="2" conaffinity="3" friction="1 .005 .0001" condim="3" solref=".003 1" solimp=".95 .99 .001 .5 2" />
+      <geom name="left_hand_base_link_collision_000_027" type="mesh" mesh="left_mesh_0033" pos="0 0 0" quat="1 0 0 0" rgba="0.71999999999999997 0.73999999999999999 0.76000000000000001 1" group="3" contype="2" conaffinity="3" friction="1 .005 .0001" condim="3" solref=".003 1" solimp=".95 .99 .001 .5 2" />
+      <geom name="left_hand_base_link_collision_000_028" type="mesh" mesh="left_mesh_0034" pos="0 0 0" quat="1 0 0 0" rgba="0.71999999999999997 0.73999999999999999 0.76000000000000001 1" group="3" contype="2" conaffinity="3" friction="1 .005 .0001" condim="3" solref=".003 1" solimp=".95 .99 .001 .5 2" />
+      <geom name="left_hand_base_link_collision_000_029" type="mesh" mesh="left_mesh_0035" pos="0 0 0" quat="1 0 0 0" rgba="0.71999999999999997 0.73999999999999999 0.76000000000000001 1" group="3" contype="2" conaffinity="3" friction="1 .005 .0001" condim="3" solref=".003 1" solimp=".95 .99 .001 .5 2" />
+      <geom name="left_hand_base_link_collision_000_030" type="mesh" mesh="left_mesh_0036" pos="0 0 0" quat="1 0 0 0" rgba="0.71999999999999997 0.73999999999999999 0.76000000000000001 1" group="3" contype="2" conaffinity="3" friction="1 .005 .0001" condim="3" solref=".003 1" solimp=".95 .99 .001 .5 2" />
+      <geom name="left_hand_base_link_collision_000_031" type="mesh" mesh="left_mesh_0037" pos="0 0 0" quat="1 0 0 0" rgba="0.71999999999999997 0.73999999999999999 0.76000000000000001 1" group="3" contype="2" conaffinity="3" friction="1 .005 .0001" condim="3" solref=".003 1" solimp=".95 .99 .001 .5 2" />
+      <geom name="left_hand_base_link_collision_000_032" type="mesh" mesh="left_mesh_0038" pos="0 0 0" quat="1 0 0 0" rgba="0.71999999999999997 0.73999999999999999 0.76000000000000001 1" group="3" contype="2" conaffinity="3" friction="1 .005 .0001" condim="3" solref=".003 1" solimp=".95 .99 .001 .5 2" />
+      <geom name="left_hand_base_link_collision_000_033" type="mesh" mesh="left_mesh_0039" pos="0 0 0" quat="1 0 0 0" rgba="0.71999999999999997 0.73999999999999999 0.76000000000000001 1" group="3" contype="2" conaffinity="3" friction="1 .005 .0001" condim="3" solref=".003 1" solimp=".95 .99 .001 .5 2" />
+      <geom name="left_hand_base_link_collision_000_034" type="mesh" mesh="left_mesh_0040" pos="0 0 0" quat="1 0 0 0" rgba="0.71999999999999997 0.73999999999999999 0.76000000000000001 1" group="3" contype="2" conaffinity="3" friction="1 .005 .0001" condim="3" solref=".003 1" solimp=".95 .99 .001 .5 2" />
+      <geom name="left_hand_base_link_collision_000_035" type="mesh" mesh="left_mesh_0041" pos="0 0 0" quat="1 0 0 0" rgba="0.71999999999999997 0.73999999999999999 0.76000000000000001 1" group="3" contype="2" conaffinity="3" friction="1 .005 .0001" condim="3" solref=".003 1" solimp=".95 .99 .001 .5 2" />
+      <geom name="left_hand_base_link_collision_000_036" type="mesh" mesh="left_mesh_0042" pos="0 0 0" quat="1 0 0 0" rgba="0.71999999999999997 0.73999999999999999 0.76000000000000001 1" group="3" contype="2" conaffinity="3" friction="1 .005 .0001" condim="3" solref=".003 1" solimp=".95 .99 .001 .5 2" />
+      <geom name="left_hand_base_link_collision_000_037" type="mesh" mesh="left_mesh_0043" pos="0 0 0" quat="1 0 0 0" rgba="0.71999999999999997 0.73999999999999999 0.76000000000000001 1" group="3" contype="2" conaffinity="3" friction="1 .005 .0001" condim="3" solref=".003 1" solimp=".95 .99 .001 .5 2" />
+      <geom name="left_hand_base_link_collision_000_038" type="mesh" mesh="left_mesh_0044" pos="0 0 0" quat="1 0 0 0" rgba="0.71999999999999997 0.73999999999999999 0.76000000000000001 1" group="3" contype="2" conaffinity="3" friction="1 .005 .0001" condim="3" solref=".003 1" solimp=".95 .99 .001 .5 2" />
+      <geom name="left_hand_base_link_collision_000_039" type="mesh" mesh="left_mesh_0045" pos="0 0 0" quat="1 0 0 0" rgba="0.71999999999999997 0.73999999999999999 0.76000000000000001 1" group="3" contype="2" conaffinity="3" friction="1 .005 .0001" condim="3" solref=".003 1" solimp=".95 .99 .001 .5 2" />
+      <geom name="left_hand_base_link_collision_000_040" type="mesh" mesh="left_mesh_0046" pos="0 0 0" quat="1 0 0 0" rgba="0.71999999999999997 0.73999999999999999 0.76000000000000001 1" group="3" contype="2" conaffinity="3" friction="1 .005 .0001" condim="3" solref=".003 1" solimp=".95 .99 .001 .5 2" />
+      <geom name="left_hand_base_link_collision_000_041" type="mesh" mesh="left_mesh_0047" pos="0 0 0" quat="1 0 0 0" rgba="0.71999999999999997 0.73999999999999999 0.76000000000000001 1" group="3" contype="2" conaffinity="3" friction="1 .005 .0001" condim="3" solref=".003 1" solimp=".95 .99 .001 .5 2" />
+      <body name="left_thumb_CMP_Link" pos="0.0019978367009119602 -0.019535871927606498 0.052027973654637197" quat="1 0 0 0">
+        <inertial mass="0.026" pos="2.1632990880398298e-06 0.00030318192760649798 0.0010430763453628" fullinertia="2.03e-06 2.2900000000000001e-06 2.2199999999999999e-06 0 0 0" />
+        <joint name="left_thumb_CMP_joint" type="hinge" axis="0 0 1" range="0 1.92" armature="0.004364" damping="0.083" frictionloss="0.004" />
+        <geom name="left_thumb_CMP_Link_visual_000_000" type="mesh" mesh="left_mesh_0048" pos="0 0 0" quat="1 0 0 0" rgba="0.71999999999999997 0.73999999999999999 0.78000000000000003 1" group="1" contype="0" conaffinity="0" />
+        <geom name="left_thumb_CMP_Link_collision_000_000" type="mesh" mesh="left_mesh_0049" pos="0 0 0" quat="1 0 0 0" rgba="0.71999999999999997 0.73999999999999999 0.76000000000000001 1" group="3" contype="2" conaffinity="3" friction="1 .005 .0001" condim="3" solref=".003 1" solimp=".95 .99 .001 .5 2" />
+        <geom name="left_thumb_CMP_Link_collision_000_001" type="mesh" mesh="left_mesh_0050" pos="0 0 0" quat="1 0 0 0" rgba="0.71999999999999997 0.73999999999999999 0.76000000000000001 1" group="3" contype="2" conaffinity="3" friction="1 .005 .0001" condim="3" solref=".003 1" solimp=".95 .99 .001 .5 2" />
+        <geom name="left_thumb_CMP_Link_collision_000_002" type="mesh" mesh="left_mesh_0051" pos="0 0 0" quat="1 0 0 0" rgba="0.71999999999999997 0.73999999999999999 0.76000000000000001 1" group="3" contype="2" conaffinity="3" friction="1 .005 .0001" condim="3" solref=".003 1" solimp=".95 .99 .001 .5 2" />
+        <geom name="left_thumb_CMP_Link_collision_000_003" type="mesh" mesh="left_mesh_0052" pos="0 0 0" quat="1 0 0 0" rgba="0.71999999999999997 0.73999999999999999 0.76000000000000001 1" group="3" contype="2" conaffinity="3" friction="1 .005 .0001" condim="3" solref=".003 1" solimp=".95 .99 .001 .5 2" />
+        <geom name="left_thumb_CMP_Link_collision_000_004" type="mesh" mesh="left_mesh_0053" pos="0 0 0" quat="1 0 0 0" rgba="0.71999999999999997 0.73999999999999999 0.76000000000000001 1" group="3" contype="2" conaffinity="3" friction="1 .005 .0001" condim="3" solref=".003 1" solimp=".95 .99 .001 .5 2" />
+        <body name="left_thumb_CMR_Link" pos="0 -0.0094641273542204005 -3.1942415635699598e-05" quat="1 0 0 0">
+          <inertial mass="0.012" pos="-0.00128415629306084 -0.0060156407181731 -4.0555699760501199e-06" fullinertia="9.29999771710957e-07 9.5000000000000001e-07 5.7000022828904303e-07 -1.9999993658636701e-08 2.8667752496762898e-10 -1.5926534214665301e-11" />
+          <joint name="left_thumb_CMR_joint" type="hinge" axis="0 -0.999999985457346 0.000170544153169872" range="-0.4224 1.4277" armature="0.001005" damping="0.008" frictionloss="0.024" />
+          <geom name="left_thumb_CMR_Link_visual_000_000" type="mesh" mesh="left_mesh_0054" pos="0 0 0" quat="1 0 0 0" rgba="0.71999999999999997 0.73999999999999999 0.78000000000000003 1" group="1" contype="0" conaffinity="0" />
+          <geom name="left_thumb_CMR_Link_collision_000_000" type="mesh" mesh="left_mesh_0055" pos="0 0 0" quat="1 0 0 0" rgba="0.71999999999999997 0.73999999999999999 0.76000000000000001 1" group="3" contype="2" conaffinity="3" friction="1 .005 .0001" condim="3" solref=".003 1" solimp=".95 .99 .001 .5 2" />
+          <geom name="left_thumb_CMR_Link_collision_000_001" type="mesh" mesh="left_mesh_0056" pos="0 0 0" quat="1 0 0 0" rgba="0.71999999999999997 0.73999999999999999 0.76000000000000001 1" group="3" contype="2" conaffinity="3" friction="1 .005 .0001" condim="3" solref=".003 1" solimp=".95 .99 .001 .5 2" />
+          <geom name="left_thumb_CMR_Link_collision_000_002" type="mesh" mesh="left_mesh_0057" pos="0 0 0" quat="1 0 0 0" rgba="0.71999999999999997 0.73999999999999999 0.76000000000000001 1" group="3" contype="2" conaffinity="3" friction="1 .005 .0001" condim="3" solref=".003 1" solimp=".95 .99 .001 .5 2" />
+          <body name="left_thumb_MCP_Link" pos="0 -0.0119999521610516 0" quat="1 0 0 0">
+            <inertial mass="0.067" pos="-0.0023355659180092098 -0.0225090785571215 -1.7502839808019699e-05" fullinertia="1.4220000240971799e-05 6.6000000000000003e-06 1.4599999759028201e-05 -7.9998381981125304e-07 -3.0260405413249897e-10 -2.0637055027223301e-08" />
+            <joint name="left_thumb_MCP_joint" type="hinge" axis="-0.142628833818122 0.000168800639916136 0.989776230907788" range="-0.0845 1.3292" armature="0.001455" damping="0.017" frictionloss="0.021" />
+            <geom name="left_thumb_MCP_Link_visual_000_000" type="mesh" mesh="left_mesh_0058" pos="0 0 0" quat="1 0 0 0" rgba="0.71999999999999997 0.73999999999999999 0.78000000000000003 1" group="1" contype="0" conaffinity="0" />
+            <geom name="left_thumb_MCP_Link_visual_001_000" type="mesh" mesh="left_mesh_0059" pos="0 0 0" quat="1 0 0 0" rgba="0.59999999999999998 0.60999999999999999 0.67000000000000004 1" group="1" contype="0" conaffinity="0" />
+            <geom name="left_thumb_MCP_Link_visual_002_000" type="mesh" mesh="left_mesh_0060" pos="0 0 0" quat="1 0 0 0" rgba="0.59999999999999998 0.60999999999999999 0.67000000000000004 1" group="1" contype="0" conaffinity="0" />
+            <geom name="left_thumb_MCP_Link_collision_000_000" type="mesh" mesh="left_mesh_0061" pos="0 0 0" quat="1 0 0 0" rgba="0.71999999999999997 0.73999999999999999 0.76000000000000001 1" group="3" contype="2" conaffinity="3" friction="1 .005 .0001" condim="3" solref=".003 1" solimp=".95 .99 .001 .5 2" />
+            <geom name="left_thumb_MCP_Link_collision_000_001" type="mesh" mesh="left_mesh_0062" pos="0 0 0" quat="1 0 0 0" rgba="0.71999999999999997 0.73999999999999999 0.76000000000000001 1" group="3" contype="2" conaffinity="3" friction="1 .005 .0001" condim="3" solref=".003 1" solimp=".95 .99 .001 .5 2" />
+            <geom name="left_thumb_MCP_Link_collision_000_002" type="mesh" mesh="left_mesh_0063" pos="0 0 0" quat="1 0 0 0" rgba="0.71999999999999997 0.73999999999999999 0.76000000000000001 1" group="3" contype="2" conaffinity="3" friction="1 .005 .0001" condim="3" solref=".003 1" solimp=".95 .99 .001 .5 2" />
+            <body name="left_thumb_PIP_Link" pos="0 -0.042609219690613903 0" quat="1 0 0 0">
+              <inertial mass="0.035" pos="-0.0010080958658382499 -0.019132598866507599 -9.2385763690767204e-05" fullinertia="4.0699995180564701e-06 2.6900000000000001e-06 3.3100004819435401e-06 3.0023880289276998e-08 6.0520810826499495e-10 -2.9976100686633e-08" />
+              <joint name="left_thumb_PIP_joint" type="hinge" axis="-0.142628833818122 0.000168800639916073 0.989776230907788" range="-0.2618 1.5533" armature="0.001537" damping="0.0" frictionloss="0.024" />
+              <geom name="left_thumb_PIP_Link_visual_000_000" type="mesh" mesh="left_mesh_0064" pos="0 0 0" quat="1 0 0 0" rgba="0.71999999999999997 0.73999999999999999 0.78000000000000003 1" group="1" contype="0" conaffinity="0" />
+              <geom name="left_thumb_PIP_Link_visual_001_000" type="mesh" mesh="left_mesh_0065" pos="0 0 0" quat="1 0 0 0" rgba="0.59999999999999998 0.60999999999999999 0.67000000000000004 1" group="1" contype="0" conaffinity="0" />
+              <geom name="left_thumb_PIP_Link_visual_002_000" type="mesh" mesh="left_mesh_0066" pos="0 0 0" quat="1 0 0 0" rgba="0.59999999999999998 0.60999999999999999 0.67000000000000004 1" group="1" contype="0" conaffinity="0" />
+              <geom name="left_thumb_PIP_Link_collision_000_000" type="mesh" mesh="left_mesh_0067" pos="0 0 0" quat="1 0 0 0" rgba="0.71999999999999997 0.73999999999999999 0.76000000000000001 1" group="3" contype="2" conaffinity="3" friction="1 .005 .0001" condim="3" solref=".003 1" solimp=".95 .99 .001 .5 2" />
+              <geom name="left_thumb_PIP_Link_collision_000_001" type="mesh" mesh="left_mesh_0068" pos="0 0 0" quat="1 0 0 0" rgba="0.71999999999999997 0.73999999999999999 0.76000000000000001 1" group="3" contype="2" conaffinity="3" friction="1 .005 .0001" condim="3" solref=".003 1" solimp=".95 .99 .001 .5 2" />
+              <geom name="left_thumb_PIP_Link_collision_000_002" type="mesh" mesh="left_mesh_0069" pos="0 0 0" quat="1 0 0 0" rgba="0.71999999999999997 0.73999999999999999 0.76000000000000001 1" group="3" contype="2" conaffinity="3" friction="1 .005 .0001" condim="3" solref=".003 1" solimp=".95 .99 .001 .5 2" />
+              <geom name="left_thumb_PIP_Link_collision_000_003" type="mesh" mesh="left_mesh_0070" pos="0 0 0" quat="1 0 0 0" rgba="0.71999999999999997 0.73999999999999999 0.76000000000000001 1" group="3" contype="2" conaffinity="3" friction="1 .005 .0001" condim="3" solref=".003 1" solimp=".95 .99 .001 .5 2" />
+              <geom name="left_thumb_PIP_Link_collision_000_004" type="mesh" mesh="left_mesh_0071" pos="0 0 0" quat="1 0 0 0" rgba="0.71999999999999997 0.73999999999999999 0.76000000000000001 1" group="3" contype="2" conaffinity="3" friction="1 .005 .0001" condim="3" solref=".003 1" solimp=".95 .99 .001 .5 2" />
+              <geom name="left_thumb_PIP_Link_collision_000_005" type="mesh" mesh="left_mesh_0072" pos="0 0 0" quat="1 0 0 0" rgba="0.71999999999999997 0.73999999999999999 0.76000000000000001 1" group="3" contype="2" conaffinity="3" friction="1 .005 .0001" condim="3" solref=".003 1" solimp=".95 .99 .001 .5 2" />
+              <geom name="left_thumb_PIP_Link_collision_000_006" type="mesh" mesh="left_mesh_0073" pos="0 0 0" quat="1 0 0 0" rgba="0.71999999999999997 0.73999999999999999 0.76000000000000001 1" group="3" contype="2" conaffinity="3" friction="1 .005 .0001" condim="3" solref=".003 1" solimp=".95 .99 .001 .5 2" />
+              <geom name="left_thumb_PIP_Link_collision_000_007" type="mesh" mesh="left_mesh_0074" pos="0 0 0" quat="1 0 0 0" rgba="0.71999999999999997 0.73999999999999999 0.76000000000000001 1" group="3" contype="2" conaffinity="3" friction="1 .005 .0001" condim="3" solref=".003 1" solimp=".95 .99 .001 .5 2" />
+              <geom name="left_thumb_PIP_Link_collision_000_008" type="mesh" mesh="left_mesh_0075" pos="0 0 0" quat="1 0 0 0" rgba="0.71999999999999997 0.73999999999999999 0.76000000000000001 1" group="3" contype="2" conaffinity="3" friction="1 .005 .0001" condim="3" solref=".003 1" solimp=".95 .99 .001 .5 2" />
+              <geom name="left_thumb_PIP_Link_collision_000_009" type="mesh" mesh="left_mesh_0076" pos="0 0 0" quat="1 0 0 0" rgba="0.71999999999999997 0.73999999999999999 0.76000000000000001 1" group="3" contype="2" conaffinity="3" friction="1 .005 .0001" condim="3" solref=".003 1" solimp=".95 .99 .001 .5 2" />
+              <geom name="left_thumb_PIP_Link_collision_000_010" type="mesh" mesh="left_mesh_0077" pos="0 0 0" quat="1 0 0 0" rgba="0.71999999999999997 0.73999999999999999 0.76000000000000001 1" group="3" contype="2" conaffinity="3" friction="1 .005 .0001" condim="3" solref=".003 1" solimp=".95 .99 .001 .5 2" />
+              <geom name="left_thumb_PIP_Link_collision_000_011" type="mesh" mesh="left_mesh_0078" pos="0 0 0" quat="1 0 0 0" rgba="0.71999999999999997 0.73999999999999999 0.76000000000000001 1" group="3" contype="2" conaffinity="3" friction="1 .005 .0001" condim="3" solref=".003 1" solimp=".95 .99 .001 .5 2" />
+              <body name="left_thumb_DIP_Link" pos="0.00049463128239492704 -0.032000314982621902 7.5667780971080996e-05" quat="1 0 0 0">
+                <inertial mass="0.011" pos="-0.00296474682348623 -0.014835350247522 -0.00022384053494187801" fullinertia="1.5771440840684201e-06 1.07085115079727e-06 1.62694504202776e-06 1.8620620048173901e-07 -1.6197670668657501e-09 1.9380864117293701e-08" />
+                <joint name="left_thumb_DIP_joint" type="hinge" axis="-0.142628833818122 0.000168800639915566 0.989776230907788" range="-0.16 1.7616" armature="0.001389" damping="0.0" frictionloss="0.021" />
+                <geom name="left_thumb_DIP_Link_visual_000_000" type="mesh" mesh="left_mesh_0079" pos="0 0 0" quat="1 0 0 0" rgba="0.59999999999999998 0.60999999999999999 0.67000000000000004 1" group="1" contype="0" conaffinity="0" />
+                <geom name="left_thumb_DIP_Link_visual_001_000" type="mesh" mesh="left_mesh_0080" pos="0 0 0" quat="1 0 0 0" rgba="0.85999999999999999 0.88 0.92000000000000004 1" group="1" contype="0" conaffinity="0" />
+                <geom name="left_thumb_DIP_Link_visual_002_000" type="mesh" mesh="left_mesh_0081" pos="0 0 0" quat="1 0 0 0" rgba="0.59999999999999998 0.60999999999999999 0.67000000000000004 1" group="1" contype="0" conaffinity="0" />
+                <geom name="left_thumb_DIP_Link_collision_000_000" type="mesh" mesh="left_mesh_0082" pos="0 0 0" quat="1 0 0 0" rgba="0.71999999999999997 0.73999999999999999 0.76000000000000001 1" group="3" contype="2" conaffinity="3" friction="1 .005 .0001" condim="3" solref=".003 1" solimp=".95 .99 .001 .5 2" />
+                <geom name="left_thumb_DIP_Link_collision_000_001" type="mesh" mesh="left_mesh_0083" pos="0 0 0" quat="1 0 0 0" rgba="0.71999999999999997 0.73999999999999999 0.76000000000000001 1" group="3" contype="2" conaffinity="3" friction="1 .005 .0001" condim="3" solref=".003 1" solimp=".95 .99 .001 .5 2" />
+                <geom name="left_thumb_DIP_Link_collision_000_002" type="mesh" mesh="left_mesh_0084" pos="0 0 0" quat="1 0 0 0" rgba="0.71999999999999997 0.73999999999999999 0.76000000000000001 1" group="3" contype="2" conaffinity="3" friction="1 .005 .0001" condim="3" solref=".003 1" solimp=".95 .99 .001 .5 2" />
+                <geom name="left_thumb_DIP_Link_collision_000_003" type="mesh" mesh="left_mesh_0085" pos="0 0 0" quat="1 0 0 0" rgba="0.71999999999999997 0.73999999999999999 0.76000000000000001 1" group="3" contype="2" conaffinity="3" friction="1 .005 .0001" condim="3" solref=".003 1" solimp=".95 .99 .001 .5 2" />
+                <geom name="left_thumb_DIP_Link_collision_000_004" type="mesh" mesh="left_mesh_0086" pos="0 0 0" quat="1 0 0 0" rgba="0.71999999999999997 0.73999999999999999 0.76000000000000001 1" group="3" contype="2" conaffinity="3" friction="1 .005 .0001" condim="3" solref=".003 1" solimp=".95 .99 .001 .5 2" />
+                <geom name="left_thumb_DIP_Link_collision_000_005" type="mesh" mesh="left_mesh_0087" pos="0 0 0" quat="1 0 0 0" rgba="0.71999999999999997 0.73999999999999999 0.76000000000000001 1" group="3" contype="2" conaffinity="3" friction="1 .005 .0001" condim="3" solref=".003 1" solimp=".95 .99 .001 .5 2" />
+                <geom name="left_thumb_DIP_Link_collision_000_006" type="mesh" mesh="left_mesh_0088" pos="0 0 0" quat="1 0 0 0" rgba="0.71999999999999997 0.73999999999999999 0.76000000000000001 1" group="3" contype="2" conaffinity="3" friction="1 .005 .0001" condim="3" solref=".003 1" solimp=".95 .99 .001 .5 2" />
+                <body name="left_thumb_tip_Link" pos="0 -0.01 0.0097999999999999997" quat="1 0 0 0">
+                  <site name="left_finger1_tip" pos="0 0 0" quat="1 0 0 0" size=".0015" rgba="0 0 0 0" />
+                </body>
+              </body>
+            </body>
+          </body>
+        </body>
+      </body>
+      <body name="left_index_MPR_Link" pos="-0.0072936899876623598 -0.036976393244618003 0.097811178153407299" quat="1 0 0 0">
+        <inertial mass="0.013" pos="-0.00071603001233764001 -0.00092993675538199797 0.0081354818465927108" fullinertia="1.0100000000000001e-06 1.02e-06 1.1400000000000001e-06 0 7.0000000000000005e-08 0" />
+        <joint name="left_index_MPR_joint" type="hinge" axis="0.99835714347749 0.0572975918787191 0" range="-0.1745 0.5236" armature="0.002399" damping="0.015" frictionloss="0.026" />
+        <geom name="left_index_MPR_Link_visual_000_000" type="mesh" mesh="left_mesh_0089" pos="0 0 0" quat="1 0 0 0" rgba="0.71999999999999997 0.73999999999999999 0.78000000000000003 1" group="1" contype="0" conaffinity="0" />
+        <geom name="left_index_MPR_Link_collision_000_000" type="mesh" mesh="left_mesh_0090" pos="0 0 0" quat="1 0 0 0" rgba="0.71999999999999997 0.73999999999999999 0.76000000000000001 1" group="3" contype="2" conaffinity="3" friction="1 .005 .0001" condim="3" solref=".003 1" solimp=".95 .99 .001 .5 2" />
+        <geom name="left_index_MPR_Link_collision_000_001" type="mesh" mesh="left_mesh_0091" pos="0 0 0" quat="1 0 0 0" rgba="0.71999999999999997 0.73999999999999999 0.76000000000000001 1" group="3" contype="2" conaffinity="3" friction="1 .005 .0001" condim="3" solref=".003 1" solimp=".95 .99 .001 .5 2" />
+        <body name="left_index_MCP_Link" pos="0.00185797304403404 -0.00087557300429342395 0.015980617191811201" quat="1 0 0 0">
+          <inertial mass="0.0658" pos="0.0010307549436283201 -0.00138437375108857 0.023483084654781501" fullinertia="1.605e-05 1.571e-05 4.9699999999999998e-06 4.9999999999999998e-08 -4.5999999999999999e-07 6.4000000000000001e-07" />
+          <joint name="left_index_MCP_joint" type="hinge" axis="-0.0571896789948211 0.996482943134821 0.0612460991234106" range="-0.0925 1.583" armature="0.000896" damping="0.0" frictionloss="0.0" />
+          <geom name="left_index_MCP_Link_visual_000_000" type="mesh" mesh="left_mesh_0092" pos="0 0 0" quat="1 0 0 0" rgba="0.71999999999999997 0.73999999999999999 0.78000000000000003 1" group="1" contype="0" conaffinity="0" />
+          <geom name="left_index_MCP_Link_visual_001_000" type="mesh" mesh="left_mesh_0093" pos="0 0 0" quat="1 0 0 0" rgba="0.59999999999999998 0.60999999999999999 0.67000000000000004 1" group="1" contype="0" conaffinity="0" />
+          <geom name="left_index_MCP_Link_visual_002_000" type="mesh" mesh="left_mesh_0094" pos="0 0 0" quat="1 0 0 0" rgba="0.59999999999999998 0.60999999999999999 0.67000000000000004 1" group="1" contype="0" conaffinity="0" />
+          <geom name="left_index_MCP_Link_collision_000_000" type="mesh" mesh="left_mesh_0095" pos="0 0 0" quat="1 0 0 0" rgba="0.71999999999999997 0.73999999999999999 0.76000000000000001 1" group="3" contype="2" conaffinity="3" friction="1 .005 .0001" condim="3" solref=".003 1" solimp=".95 .99 .001 .5 2" />
+          <geom name="left_index_MCP_Link_collision_000_001" type="mesh" mesh="left_mesh_0096" pos="0 0 0" quat="1 0 0 0" rgba="0.71999999999999997 0.73999999999999999 0.76000000000000001 1" group="3" contype="2" conaffinity="3" friction="1 .005 .0001" condim="3" solref=".003 1" solimp=".95 .99 .001 .5 2" />
+          <geom name="left_index_MCP_Link_collision_000_002" type="mesh" mesh="left_mesh_0097" pos="0 0 0" quat="1 0 0 0" rgba="0.71999999999999997 0.73999999999999999 0.76000000000000001 1" group="3" contype="2" conaffinity="3" friction="1 .005 .0001" condim="3" solref=".003 1" solimp=".95 .99 .001 .5 2" />
+          <body name="left_index_PIP_Link" pos="0.00022176455422351501 -0.00287108870207142 0.0469200922786802" quat="1 0 0 0">
+            <inertial mass="0.0332" pos="0.0027887703894047999 -0.000930845049017148 0.017746592376101301" fullinertia="3.0900000000000001e-06 2.6199999999999999e-06 2.3599999999999999e-06 2.9999999999999997e-08 -9.9999999999999995e-08 1e-08" />
+            <joint name="left_index_PIP_joint" type="hinge" axis="-0.0571896789948195 0.996482943134821 0.0612460991234103" range="-0.1452 1.6001" armature="0.001594" damping="0.0" frictionloss="0.009" />
+            <geom name="left_index_PIP_Link_visual_000_000" type="mesh" mesh="left_mesh_0098" pos="0 0 0" quat="1 0 0 0" rgba="0.71999999999999997 0.73999999999999999 0.78000000000000003 1" group="1" contype="0" conaffinity="0" />
+            <geom name="left_index_PIP_Link_visual_001_000" type="mesh" mesh="left_mesh_0099" pos="0 0 0" quat="1 0 0 0" rgba="0.59999999999999998 0.60999999999999999 0.67000000000000004 1" group="1" contype="0" conaffinity="0" />
+            <geom name="left_index_PIP_Link_visual_002_000" type="mesh" mesh="left_mesh_0100" pos="0 0 0" quat="1 0 0 0" rgba="0.59999999999999998 0.60999999999999999 0.67000000000000004 1" group="1" contype="0" conaffinity="0" />
+            <geom name="left_index_PIP_Link_collision_000_000" type="mesh" mesh="left_mesh_0101" pos="0 0 0" quat="1 0 0 0" rgba="0.71999999999999997 0.73999999999999999 0.76000000000000001 1" group="3" contype="2" conaffinity="3" friction="1 .005 .0001" condim="3" solref=".003 1" solimp=".95 .99 .001 .5 2" />
+            <geom name="left_index_PIP_Link_collision_000_001" type="mesh" mesh="left_mesh_0102" pos="0 0 0" quat="1 0 0 0" rgba="0.71999999999999997 0.73999999999999999 0.76000000000000001 1" group="3" contype="2" conaffinity="3" friction="1 .005 .0001" condim="3" solref=".003 1" solimp=".95 .99 .001 .5 2" />
+            <geom name="left_index_PIP_Link_collision_000_002" type="mesh" mesh="left_mesh_0103" pos="0 0 0" quat="1 0 0 0" rgba="0.71999999999999997 0.73999999999999999 0.76000000000000001 1" group="3" contype="2" conaffinity="3" friction="1 .005 .0001" condim="3" solref=".003 1" solimp=".95 .99 .001 .5 2" />
+            <geom name="left_index_PIP_Link_collision_000_003" type="mesh" mesh="left_mesh_0104" pos="0 0 0" quat="1 0 0 0" rgba="0.71999999999999997 0.73999999999999999 0.76000000000000001 1" group="3" contype="2" conaffinity="3" friction="1 .005 .0001" condim="3" solref=".003 1" solimp=".95 .99 .001 .5 2" />
+            <geom name="left_index_PIP_Link_collision_000_004" type="mesh" mesh="left_mesh_0105" pos="0 0 0" quat="1 0 0 0" rgba="0.71999999999999997 0.73999999999999999 0.76000000000000001 1" group="3" contype="2" conaffinity="3" friction="1 .005 .0001" condim="3" solref=".003 1" solimp=".95 .99 .001 .5 2" />
+            <geom name="left_index_PIP_Link_collision_000_005" type="mesh" mesh="left_mesh_0106" pos="0 0 0" quat="1 0 0 0" rgba="0.71999999999999997 0.73999999999999999 0.76000000000000001 1" group="3" contype="2" conaffinity="3" friction="1 .005 .0001" condim="3" solref=".003 1" solimp=".95 .99 .001 .5 2" />
+            <geom name="left_index_PIP_Link_collision_000_006" type="mesh" mesh="left_mesh_0107" pos="0 0 0" quat="1 0 0 0" rgba="0.71999999999999997 0.73999999999999999 0.76000000000000001 1" group="3" contype="2" conaffinity="3" friction="1 .005 .0001" condim="3" solref=".003 1" solimp=".95 .99 .001 .5 2" />
+            <body name="left_index_DIP_Link" pos="0.000140546972590664 -0.00180309239696645 0.029467813959443201" quat="1 0 0 0">
+              <inertial mass="0.011" pos="0.0023414034168141402 -0.00085564487427292101 0.015449369527769201" fullinertia="5.9412360544604398e-07 6.2332064711048895e-07 4.70674098945156e-07 -4.0696894447999999e-09 8.4343480991999192e-09 2.83878643697777e-09" />
+              <joint name="left_index_DIP_joint" type="hinge" axis="-0.057189678994825 0.996482943134821 0.061246099123401" range="-0.322 1.5978" armature="0.00138" damping="0.005" frictionloss="0.012" />
+              <geom name="left_index_DIP_Link_visual_000_000" type="mesh" mesh="left_mesh_0108" pos="0 0 0" quat="1 0 0 0" rgba="0.59999999999999998 0.60999999999999999 0.67000000000000004 1" group="1" contype="0" conaffinity="0" />
+              <geom name="left_index_DIP_Link_visual_001_000" type="mesh" mesh="left_mesh_0109" pos="0 0 0" quat="1 0 0 0" rgba="0.85999999999999999 0.88 0.92000000000000004 1" group="1" contype="0" conaffinity="0" />
+              <geom name="left_index_DIP_Link_visual_002_000" type="mesh" mesh="left_mesh_0110" pos="0 0 0" quat="1 0 0 0" rgba="0.59999999999999998 0.60999999999999999 0.67000000000000004 1" group="1" contype="0" conaffinity="0" />
+              <geom name="left_index_DIP_Link_collision_000_000" type="mesh" mesh="left_mesh_0111" pos="0 0 0" quat="1 0 0 0" rgba="0.71999999999999997 0.73999999999999999 0.76000000000000001 1" group="3" contype="2" conaffinity="3" friction="1 .005 .0001" condim="3" solref=".003 1" solimp=".95 .99 .001 .5 2" />
+              <geom name="left_index_DIP_Link_collision_000_001" type="mesh" mesh="left_mesh_0112" pos="0 0 0" quat="1 0 0 0" rgba="0.71999999999999997 0.73999999999999999 0.76000000000000001 1" group="3" contype="2" conaffinity="3" friction="1 .005 .0001" condim="3" solref=".003 1" solimp=".95 .99 .001 .5 2" />
+              <geom name="left_index_DIP_Link_collision_000_002" type="mesh" mesh="left_mesh_0113" pos="0 0 0" quat="1 0 0 0" rgba="0.71999999999999997 0.73999999999999999 0.76000000000000001 1" group="3" contype="2" conaffinity="3" friction="1 .005 .0001" condim="3" solref=".003 1" solimp=".95 .99 .001 .5 2" />
+              <geom name="left_index_DIP_Link_collision_000_003" type="mesh" mesh="left_mesh_0114" pos="0 0 0" quat="1 0 0 0" rgba="0.71999999999999997 0.73999999999999999 0.76000000000000001 1" group="3" contype="2" conaffinity="3" friction="1 .005 .0001" condim="3" solref=".003 1" solimp=".95 .99 .001 .5 2" />
+              <geom name="left_index_DIP_Link_collision_000_004" type="mesh" mesh="left_mesh_0115" pos="0 0 0" quat="1 0 0 0" rgba="0.71999999999999997 0.73999999999999999 0.76000000000000001 1" group="3" contype="2" conaffinity="3" friction="1 .005 .0001" condim="3" solref=".003 1" solimp=".95 .99 .001 .5 2" />
+              <geom name="left_index_DIP_Link_collision_000_005" type="mesh" mesh="left_mesh_0116" pos="0 0 0" quat="1 0 0 0" rgba="0.71999999999999997 0.73999999999999999 0.76000000000000001 1" group="3" contype="2" conaffinity="3" friction="1 .005 .0001" condim="3" solref=".003 1" solimp=".95 .99 .001 .5 2" />
+              <body name="left_index_tip_Link" pos="0.0083999999999999995 -0.00050000000000000001 0.01" quat="1 0 0 0">
+                <site name="left_finger2_tip" pos="0 0 0" quat="1 0 0 0" size=".0015" rgba="0 0 0 0" />
+              </body>
+            </body>
+          </body>
+        </body>
+      </body>
+      <body name="left_middle_MPR_Link" pos="-0.0079410229968128205 -0.0125316383697077 0.107927151340908" quat="1 0 0 0">
+        <inertial mass="0.013" pos="-0.00069304700318718003 -0.0005683416302923 0.0081569386590920005" fullinertia="1.0100000000000001e-06 1.02e-06 1.1400000000000001e-06 0 7.0000000000000005e-08 0" />
+        <joint name="left_middle_MPR_joint" type="hinge" axis="0.999807814707845 0.019186925647608 -0.00402436744312752" range="-0.3491 0.4363" armature="0.000815" damping="0.007" frictionloss="0.034" />
+        <geom name="left_middle_MPR_Link_visual_000_000" type="mesh" mesh="left_mesh_0117" pos="0 0 0" quat="1 0 0 0" rgba="0.71999999999999997 0.73999999999999999 0.78000000000000003 1" group="1" contype="0" conaffinity="0" />
+        <geom name="left_middle_MPR_Link_collision_000_000" type="mesh" mesh="left_mesh_0118" pos="0 0 0" quat="1 0 0 0" rgba="0.71999999999999997 0.73999999999999999 0.76000000000000001 1" group="3" contype="2" conaffinity="3" friction="1 .005 .0001" condim="3" solref=".003 1" solimp=".95 .99 .001 .5 2" />
+        <geom name="left_middle_MPR_Link_collision_000_001" type="mesh" mesh="left_mesh_0119" pos="0 0 0" quat="1 0 0 0" rgba="0.71999999999999997 0.73999999999999999 0.76000000000000001 1" group="3" contype="2" conaffinity="3" friction="1 .005 .0001" condim="3" solref=".003 1" solimp=".95 .99 .001 .5 2" />
+        <body name="left_middle_MCP_Link" pos="0.0018749993808023101 -0.000291231468728885 0.0159999493531395" quat="1 0 0 0">
+          <inertial mass="0.0658" pos="0.00095254361601050999 -0.00046345016156341501 0.023522039305952501" fullinertia="1.605e-05 1.5739999999999998e-05 4.9300000000000002e-06 1e-08 -4.3000000000000001e-07 2.1e-07" />
+          <joint name="left_middle_MCP_joint" type="hinge" axis="-0.0191008584448429 0.999608742349558 0.0204332920745991" range="-0.0925 1.583" armature="0.001098" damping="0.022" frictionloss="0.014" />
+          <geom name="left_middle_MCP_Link_visual_000_000" type="mesh" mesh="left_mesh_0120" pos="0 0 0" quat="1 0 0 0" rgba="0.71999999999999997 0.73999999999999999 0.78000000000000003 1" group="1" contype="0" conaffinity="0" />
+          <geom name="left_middle_MCP_Link_visual_001_000" type="mesh" mesh="left_mesh_0121" pos="0 0 0" quat="1 0 0 0" rgba="0.59999999999999998 0.60999999999999999 0.67000000000000004 1" group="1" contype="0" conaffinity="0" />
+          <geom name="left_middle_MCP_Link_visual_002_000" type="mesh" mesh="left_mesh_0122" pos="0 0 0" quat="1 0 0 0" rgba="0.59999999999999998 0.60999999999999999 0.67000000000000004 1" group="1" contype="0" conaffinity="0" />
+          <geom name="left_middle_MCP_Link_collision_000_000" type="mesh" mesh="left_mesh_0123" pos="0 0 0" quat="1 0 0 0" rgba="0.71999999999999997 0.73999999999999999 0.76000000000000001 1" group="3" contype="2" conaffinity="3" friction="1 .005 .0001" condim="3" solref=".003 1" solimp=".95 .99 .001 .5 2" />
+          <geom name="left_middle_MCP_Link_collision_000_001" type="mesh" mesh="left_mesh_0124" pos="0 0 0" quat="1 0 0 0" rgba="0.71999999999999997 0.73999999999999999 0.76000000000000001 1" group="3" contype="2" conaffinity="3" friction="1 .005 .0001" condim="3" solref=".003 1" solimp=".95 .99 .001 .5 2" />
+          <geom name="left_middle_MCP_Link_collision_000_002" type="mesh" mesh="left_mesh_0125" pos="0 0 0" quat="1 0 0 0" rgba="0.71999999999999997 0.73999999999999999 0.76000000000000001 1" group="3" contype="2" conaffinity="3" friction="1 .005 .0001" condim="3" solref=".003 1" solimp=".95 .99 .001 .5 2" />
+          <body name="left_middle_PIP_Link" pos="0.00026415050142252302 -0.00095565154131095999 0.046997918506426699" quat="1 0 0 0">
+            <inertial mass="0.0332" pos="0.0025421731145879901 -0.00031556862025245499 0.017776130799525801" fullinertia="3.1e-06 2.6199999999999999e-06 2.3599999999999999e-06 1e-08 -9.9999999999999995e-08 0" />
+            <joint name="left_middle_PIP_joint" type="hinge" axis="-0.0191008584448413 0.999608742349558 0.0204332920745958" range="-0.1452 1.6001" armature="0.00144" damping="0.016" frictionloss="0.0" />
+            <geom name="left_middle_PIP_Link_visual_000_000" type="mesh" mesh="left_mesh_0126" pos="0 0 0" quat="1 0 0 0" rgba="0.71999999999999997 0.73999999999999999 0.78000000000000003 1" group="1" contype="0" conaffinity="0" />
+            <geom name="left_middle_PIP_Link_visual_001_000" type="mesh" mesh="left_mesh_0127" pos="0 0 0" quat="1 0 0 0" rgba="0.59999999999999998 0.60999999999999999 0.67000000000000004 1" group="1" contype="0" conaffinity="0" />
+            <geom name="left_middle_PIP_Link_visual_002_000" type="mesh" mesh="left_mesh_0128" pos="0 0 0" quat="1 0 0 0" rgba="0.59999999999999998 0.60999999999999999 0.67000000000000004 1" group="1" contype="0" conaffinity="0" />
+            <geom name="left_middle_PIP_Link_collision_000_000" type="mesh" mesh="left_mesh_0129" pos="0 0 0" quat="1 0 0 0" rgba="0.71999999999999997 0.73999999999999999 0.76000000000000001 1" group="3" contype="2" conaffinity="3" friction="1 .005 .0001" condim="3" solref=".003 1" solimp=".95 .99 .001 .5 2" />
+            <geom name="left_middle_PIP_Link_collision_000_001" type="mesh" mesh="left_mesh_0130" pos="0 0 0" quat="1 0 0 0" rgba="0.71999999999999997 0.73999999999999999 0.76000000000000001 1" group="3" contype="2" conaffinity="3" friction="1 .005 .0001" condim="3" solref=".003 1" solimp=".95 .99 .001 .5 2" />
+            <geom name="left_middle_PIP_Link_collision_000_002" type="mesh" mesh="left_mesh_0131" pos="0 0 0" quat="1 0 0 0" rgba="0.71999999999999997 0.73999999999999999 0.76000000000000001 1" group="3" contype="2" conaffinity="3" friction="1 .005 .0001" condim="3" solref=".003 1" solimp=".95 .99 .001 .5 2" />
+            <geom name="left_middle_PIP_Link_collision_000_003" type="mesh" mesh="left_mesh_0132" pos="0 0 0" quat="1 0 0 0" rgba="0.71999999999999997 0.73999999999999999 0.76000000000000001 1" group="3" contype="2" conaffinity="3" friction="1 .005 .0001" condim="3" solref=".003 1" solimp=".95 .99 .001 .5 2" />
+            <geom name="left_middle_PIP_Link_collision_000_004" type="mesh" mesh="left_mesh_0133" pos="0 0 0" quat="1 0 0 0" rgba="0.71999999999999997 0.73999999999999999 0.76000000000000001 1" group="3" contype="2" conaffinity="3" friction="1 .005 .0001" condim="3" solref=".003 1" solimp=".95 .99 .001 .5 2" />
+            <geom name="left_middle_PIP_Link_collision_000_005" type="mesh" mesh="left_mesh_0134" pos="0 0 0" quat="1 0 0 0" rgba="0.71999999999999997 0.73999999999999999 0.76000000000000001 1" group="3" contype="2" conaffinity="3" friction="1 .005 .0001" condim="3" solref=".003 1" solimp=".95 .99 .001 .5 2" />
+            <geom name="left_middle_PIP_Link_collision_000_006" type="mesh" mesh="left_mesh_0135" pos="0 0 0" quat="1 0 0 0" rgba="0.71999999999999997 0.73999999999999999 0.76000000000000001 1" group="3" contype="2" conaffinity="3" friction="1 .005 .0001" condim="3" solref=".003 1" solimp=".95 .99 .001 .5 2" />
+            <body name="left_middle_DIP_Link" pos="0.000167169017596249 -0.00060016483404384097 0.029516687007240298" quat="1 0 0 0">
+              <inertial mass="0.011" pos="0.00180519864244628 -0.000280604695299522 0.0155984574286491" fullinertia="5.9506111857754498e-07 6.2679519036072698e-07 4.7294384579936402e-07 -2.74499061054545e-09 1.00403375621818e-08 1.9120580123636299e-09" />
+              <joint name="left_middle_DIP_joint" type="hinge" axis="-0.0191008584448469 0.999608742349558 0.0204332920745917" range="-0.322 1.5978" armature="0.00131" damping="0.029" frictionloss="0.008" />
+              <geom name="left_middle_DIP_Link_visual_000_000" type="mesh" mesh="left_mesh_0136" pos="0 0 0" quat="1 0 0 0" rgba="0.59999999999999998 0.60999999999999999 0.67000000000000004 1" group="1" contype="0" conaffinity="0" />
+              <geom name="left_middle_DIP_Link_visual_001_000" type="mesh" mesh="left_mesh_0137" pos="0 0 0" quat="1 0 0 0" rgba="0.85999999999999999 0.88 0.92000000000000004 1" group="1" contype="0" conaffinity="0" />
+              <geom name="left_middle_DIP_Link_visual_002_000" type="mesh" mesh="left_mesh_0138" pos="-0.000167169017596249 0.00060016483404384097 -0.029516687007240298" quat="1 0 0 0" rgba="0.59999999999999998 0.60999999999999999 0.67000000000000004 1" group="1" contype="0" conaffinity="0" />
+              <geom name="left_middle_DIP_Link_collision_000_000" type="mesh" mesh="left_mesh_0139" pos="0 0 0" quat="1 0 0 0" rgba="0.71999999999999997 0.73999999999999999 0.76000000000000001 1" group="3" contype="2" conaffinity="3" friction="1 .005 .0001" condim="3" solref=".003 1" solimp=".95 .99 .001 .5 2" />
+              <geom name="left_middle_DIP_Link_collision_000_001" type="mesh" mesh="left_mesh_0140" pos="0 0 0" quat="1 0 0 0" rgba="0.71999999999999997 0.73999999999999999 0.76000000000000001 1" group="3" contype="2" conaffinity="3" friction="1 .005 .0001" condim="3" solref=".003 1" solimp=".95 .99 .001 .5 2" />
+              <geom name="left_middle_DIP_Link_collision_000_002" type="mesh" mesh="left_mesh_0141" pos="0 0 0" quat="1 0 0 0" rgba="0.71999999999999997 0.73999999999999999 0.76000000000000001 1" group="3" contype="2" conaffinity="3" friction="1 .005 .0001" condim="3" solref=".003 1" solimp=".95 .99 .001 .5 2" />
+              <geom name="left_middle_DIP_Link_collision_000_003" type="mesh" mesh="left_mesh_0142" pos="0 0 0" quat="1 0 0 0" rgba="0.71999999999999997 0.73999999999999999 0.76000000000000001 1" group="3" contype="2" conaffinity="3" friction="1 .005 .0001" condim="3" solref=".003 1" solimp=".95 .99 .001 .5 2" />
+              <geom name="left_middle_DIP_Link_collision_000_004" type="mesh" mesh="left_mesh_0143" pos="0 0 0" quat="1 0 0 0" rgba="0.71999999999999997 0.73999999999999999 0.76000000000000001 1" group="3" contype="2" conaffinity="3" friction="1 .005 .0001" condim="3" solref=".003 1" solimp=".95 .99 .001 .5 2" />
+              <geom name="left_middle_DIP_Link_collision_000_005" type="mesh" mesh="left_mesh_0144" pos="0 0 0" quat="1 0 0 0" rgba="0.71999999999999997 0.73999999999999999 0.76000000000000001 1" group="3" contype="2" conaffinity="3" friction="1 .005 .0001" condim="3" solref=".003 1" solimp=".95 .99 .001 .5 2" />
+              <body name="left_middle_tip_Link" pos="0.0083999999999999995 -0 0.01" quat="1 0 0 0">
+                <site name="left_finger3_tip" pos="0 0 0" quat="1 0 0 0" size=".0015" rgba="0 0 0 0" />
+              </body>
+            </body>
+          </body>
+        </body>
+      </body>
+      <body name="left_ring_MPR_Link" pos="-0.0080884226587772893 0.0124508350538634 0.103836133387329" quat="1 0 0 0">
+        <inertial mass="0.013" pos="-0.00073473734122271096 -0.00020703505386340099 0.0081737866126709996" fullinertia="1.0100000000000001e-06 1.02e-06 1.1400000000000001e-06 0 7.0000000000000005e-08 0" />
+        <joint name="left_ring_MPR_joint" type="hinge" axis="0.999813819455818 -0.0191527157615282 -0.00234518743967805" range="-0.4363 0.3491" armature="0.000668" damping="0.024" frictionloss="0.0" />
+        <geom name="left_ring_MPR_Link_visual_000_000" type="mesh" mesh="left_mesh_0145" pos="0 0 0" quat="1 0 0 0" rgba="0.71999999999999997 0.73999999999999999 0.78000000000000003 1" group="1" contype="0" conaffinity="0" />
+        <geom name="left_ring_MPR_Link_collision_000_000" type="mesh" mesh="left_mesh_0146" pos="0 0 0" quat="1 0 0 0" rgba="0.71999999999999997 0.73999999999999999 0.76000000000000001 1" group="3" contype="2" conaffinity="3" friction="1 .005 .0001" condim="3" solref=".003 1" solimp=".95 .99 .001 .5 2" />
+        <geom name="left_ring_MPR_Link_collision_000_001" type="mesh" mesh="left_mesh_0147" pos="0 0 0" quat="1 0 0 0" rgba="0.71999999999999997 0.73999999999999999 0.76000000000000001 1" group="3" contype="2" conaffinity="3" friction="1 .005 .0001" condim="3" solref=".003 1" solimp=".95 .99 .001 .5 2" />
+        <body name="left_ring_MCP_Link" pos="0.00184812472405304 0.00029180872938660098 0.016003065344464901" quat="1 0 0 0">
+          <inertial mass="0.0658" pos="0.00095252793472424895 0.00046169621674999902 0.023519921268206099" fullinertia="1.605e-05 1.5739999999999998e-05 4.9300000000000002e-06 1e-08 -4.3000000000000001e-07 2.1e-07" />
+          <joint name="left_ring_MCP_joint" type="hinge" axis="0.0191008584234173 0.999608742351176 -0.0204332920154781" range="-0.0925 1.583" armature="0.001435" damping="0.007" frictionloss="0.0" />
+          <geom name="left_ring_MCP_Link_visual_000_000" type="mesh" mesh="left_mesh_0148" pos="0 0 0" quat="1 0 0 0" rgba="0.71999999999999997 0.73999999999999999 0.78000000000000003 1" group="1" contype="0" conaffinity="0" />
+          <geom name="left_ring_MCP_Link_visual_001_000" type="mesh" mesh="left_mesh_0149" pos="0 0 0" quat="1 0 0 0" rgba="0.59999999999999998 0.60999999999999999 0.67000000000000004 1" group="1" contype="0" conaffinity="0" />
+          <geom name="left_ring_MCP_Link_visual_002_000" type="mesh" mesh="left_mesh_0150" pos="0 0 0" quat="1 0 0 0" rgba="0.59999999999999998 0.60999999999999999 0.67000000000000004 1" group="1" contype="0" conaffinity="0" />
+          <geom name="left_ring_MCP_Link_collision_000_000" type="mesh" mesh="left_mesh_0151" pos="0 0 0" quat="1 0 0 0" rgba="0.71999999999999997 0.73999999999999999 0.76000000000000001 1" group="3" contype="2" conaffinity="3" friction="1 .005 .0001" condim="3" solref=".003 1" solimp=".95 .99 .001 .5 2" />
+          <geom name="left_ring_MCP_Link_collision_000_001" type="mesh" mesh="left_mesh_0152" pos="0 0 0" quat="1 0 0 0" rgba="0.71999999999999997 0.73999999999999999 0.76000000000000001 1" group="3" contype="2" conaffinity="3" friction="1 .005 .0001" condim="3" solref=".003 1" solimp=".95 .99 .001 .5 2" />
+          <geom name="left_ring_MCP_Link_collision_000_002" type="mesh" mesh="left_mesh_0153" pos="0 0 0" quat="1 0 0 0" rgba="0.71999999999999997 0.73999999999999999 0.76000000000000001 1" group="3" contype="2" conaffinity="3" friction="1 .005 .0001" condim="3" solref=".003 1" solimp=".95 .99 .001 .5 2" />
+          <body name="left_ring_PIP_Link" pos="0.000185213362502299 0.00095716509756628399 0.046998265077329099" quat="1 0 0 0">
+            <inertial mass="0.0332" pos="0.00262109457222195 0.000312411119183715 0.017773686190876999" fullinertia="3.1e-06 2.6199999999999999e-06 2.3599999999999999e-06 1e-08 -9.9999999999999995e-08 0" />
+            <joint name="left_ring_PIP_joint" type="hinge" axis="0.0191008584234188 0.999608742351175 -0.0204332920154819" range="-0.1452 1.6001" armature="0.00075" damping="0.006" frictionloss="0.023" />
+            <geom name="left_ring_PIP_Link_visual_000_000" type="mesh" mesh="left_mesh_0154" pos="0 0 0" quat="1 0 0 0" rgba="0.71999999999999997 0.73999999999999999 0.78000000000000003 1" group="1" contype="0" conaffinity="0" />
+            <geom name="left_ring_PIP_Link_visual_001_000" type="mesh" mesh="left_mesh_0155" pos="0 0 0" quat="1 0 0 0" rgba="0.59999999999999998 0.60999999999999999 0.67000000000000004 1" group="1" contype="0" conaffinity="0" />
+            <geom name="left_ring_PIP_Link_visual_002_000" type="mesh" mesh="left_mesh_0156" pos="0 0 0" quat="1 0 0 0" rgba="0.59999999999999998 0.60999999999999999 0.67000000000000004 1" group="1" contype="0" conaffinity="0" />
+            <geom name="left_ring_PIP_Link_collision_000_000" type="mesh" mesh="left_mesh_0157" pos="0 0 0" quat="1 0 0 0" rgba="0.71999999999999997 0.73999999999999999 0.76000000000000001 1" group="3" contype="2" conaffinity="3" friction="1 .005 .0001" condim="3" solref=".003 1" solimp=".95 .99 .001 .5 2" />
+            <geom name="left_ring_PIP_Link_collision_000_001" type="mesh" mesh="left_mesh_0158" pos="0 0 0" quat="1 0 0 0" rgba="0.71999999999999997 0.73999999999999999 0.76000000000000001 1" group="3" contype="2" conaffinity="3" friction="1 .005 .0001" condim="3" solref=".003 1" solimp=".95 .99 .001 .5 2" />
+            <geom name="left_ring_PIP_Link_collision_000_002" type="mesh" mesh="left_mesh_0159" pos="0 0 0" quat="1 0 0 0" rgba="0.71999999999999997 0.73999999999999999 0.76000000000000001 1" group="3" contype="2" conaffinity="3" friction="1 .005 .0001" condim="3" solref=".003 1" solimp=".95 .99 .001 .5 2" />
+            <geom name="left_ring_PIP_Link_collision_000_003" type="mesh" mesh="left_mesh_0160" pos="0 0 0" quat="1 0 0 0" rgba="0.71999999999999997 0.73999999999999999 0.76000000000000001 1" group="3" contype="2" conaffinity="3" friction="1 .005 .0001" condim="3" solref=".003 1" solimp=".95 .99 .001 .5 2" />
+            <geom name="left_ring_PIP_Link_collision_000_004" type="mesh" mesh="left_mesh_0161" pos="0 0 0" quat="1 0 0 0" rgba="0.71999999999999997 0.73999999999999999 0.76000000000000001 1" group="3" contype="2" conaffinity="3" friction="1 .005 .0001" condim="3" solref=".003 1" solimp=".95 .99 .001 .5 2" />
+            <geom name="left_ring_PIP_Link_collision_000_005" type="mesh" mesh="left_mesh_0162" pos="0 0 0" quat="1 0 0 0" rgba="0.71999999999999997 0.73999999999999999 0.76000000000000001 1" group="3" contype="2" conaffinity="3" friction="1 .005 .0001" condim="3" solref=".003 1" solimp=".95 .99 .001 .5 2" />
+            <geom name="left_ring_PIP_Link_collision_000_006" type="mesh" mesh="left_mesh_0163" pos="0 0 0" quat="1 0 0 0" rgba="0.71999999999999997 0.73999999999999999 0.76000000000000001 1" group="3" contype="2" conaffinity="3" friction="1 .005 .0001" condim="3" solref=".003 1" solimp=".95 .99 .001 .5 2" />
+            <body name="left_ring_DIP_Link" pos="0.00011759316658045999 0.00060111663666523004 0.029516906779473901" quat="1 0 0 0">
+              <inertial mass="0.011" pos="0.0019337041329142201 0.00029440175524575798 0.0155957657750394" fullinertia="5.94978020293273e-07 6.2679452935827295e-07 4.7286076201063601e-07 1.26076786781819e-09 1.0039982539090801e-08 -8.78201564090911e-10" />
+              <joint name="left_ring_DIP_joint" type="hinge" axis="0.0191008584234135 0.999608742351175 -0.0204332920154918" range="-0.322 1.5978" armature="0.001789" damping="0.0" frictionloss="0.004" />
+              <geom name="left_ring_DIP_Link_visual_000_000" type="mesh" mesh="left_mesh_0164" pos="0 0 0" quat="1 0 0 0" rgba="0.59999999999999998 0.60999999999999999 0.67000000000000004 1" group="1" contype="0" conaffinity="0" />
+              <geom name="left_ring_DIP_Link_visual_001_000" type="mesh" mesh="left_mesh_0165" pos="0 0 0" quat="1 0 0 0" rgba="0.85999999999999999 0.88 0.92000000000000004 1" group="1" contype="0" conaffinity="0" />
+              <geom name="left_ring_DIP_Link_visual_002_000" type="mesh" mesh="left_mesh_0166" pos="0 0 0" quat="1 0 0 0" rgba="0.59999999999999998 0.60999999999999999 0.67000000000000004 1" group="1" contype="0" conaffinity="0" />
+              <geom name="left_ring_DIP_Link_collision_000_000" type="mesh" mesh="left_mesh_0167" pos="0 0 0" quat="1 0 0 0" rgba="0.71999999999999997 0.73999999999999999 0.76000000000000001 1" group="3" contype="2" conaffinity="3" friction="1 .005 .0001" condim="3" solref=".003 1" solimp=".95 .99 .001 .5 2" />
+              <geom name="left_ring_DIP_Link_collision_000_001" type="mesh" mesh="left_mesh_0168" pos="0 0 0" quat="1 0 0 0" rgba="0.71999999999999997 0.73999999999999999 0.76000000000000001 1" group="3" contype="2" conaffinity="3" friction="1 .005 .0001" condim="3" solref=".003 1" solimp=".95 .99 .001 .5 2" />
+              <geom name="left_ring_DIP_Link_collision_000_002" type="mesh" mesh="left_mesh_0169" pos="0 0 0" quat="1 0 0 0" rgba="0.71999999999999997 0.73999999999999999 0.76000000000000001 1" group="3" contype="2" conaffinity="3" friction="1 .005 .0001" condim="3" solref=".003 1" solimp=".95 .99 .001 .5 2" />
+              <geom name="left_ring_DIP_Link_collision_000_003" type="mesh" mesh="left_mesh_0170" pos="0 0 0" quat="1 0 0 0" rgba="0.71999999999999997 0.73999999999999999 0.76000000000000001 1" group="3" contype="2" conaffinity="3" friction="1 .005 .0001" condim="3" solref=".003 1" solimp=".95 .99 .001 .5 2" />
+              <geom name="left_ring_DIP_Link_collision_000_004" type="mesh" mesh="left_mesh_0171" pos="0 0 0" quat="1 0 0 0" rgba="0.71999999999999997 0.73999999999999999 0.76000000000000001 1" group="3" contype="2" conaffinity="3" friction="1 .005 .0001" condim="3" solref=".003 1" solimp=".95 .99 .001 .5 2" />
+              <geom name="left_ring_DIP_Link_collision_000_005" type="mesh" mesh="left_mesh_0172" pos="0 0 0" quat="1 0 0 0" rgba="0.71999999999999997 0.73999999999999999 0.76000000000000001 1" group="3" contype="2" conaffinity="3" friction="1 .005 .0001" condim="3" solref=".003 1" solimp=".95 .99 .001 .5 2" />
+              <body name="left_ring_tip_Link" pos="0.0083999999999999995 0.000185 0.01" quat="1 0 0 0">
+                <site name="left_finger4_tip" pos="0 0 0" quat="1 0 0 0" size=".0015" rgba="0 0 0 0" />
+              </body>
+            </body>
+          </body>
+        </body>
+      </body>
+      <body name="left_little_MPR_Link" pos="-0.0070232453424196898 0.036511898992999101 0.090515791699293399" quat="1 0 0 0">
+        <inertial mass="0.013" pos="-0.00080857465758031003 0.00016068100700089601 0.0081883083007066003" fullinertia="4.2e-07 4.2e-07 4.2e-07 0 0 0" />
+        <joint name="left_little_MPR_joint" type="hinge" axis="0.998363207212642 -0.0571125018185487 0.00301141496872135" range="-0.5236 0.1745" armature="0.000915" damping="0.018" frictionloss="0.0" />
+        <geom name="left_little_MPR_Link_visual_000_000" type="mesh" mesh="left_mesh_0173" pos="0 0 0" quat="1 0 0 0" rgba="0.71999999999999997 0.73999999999999999 0.78000000000000003 1" group="1" contype="0" conaffinity="0" />
+        <geom name="left_little_MPR_Link_collision_000_000" type="mesh" mesh="left_mesh_0174" pos="0 0 0" quat="1 0 0 0" rgba="0.71999999999999997 0.73999999999999999 0.76000000000000001 1" group="3" contype="2" conaffinity="3" friction="1 .005 .0001" condim="3" solref=".003 1" solimp=".95 .99 .001 .5 2" />
+        <geom name="left_little_MPR_Link_collision_000_001" type="mesh" mesh="left_mesh_0175" pos="0 0 0" quat="1 0 0 0" rgba="0.71999999999999997 0.73999999999999999 0.76000000000000001 1" group="3" contype="2" conaffinity="3" friction="1 .005 .0001" condim="3" solref=".003 1" solimp=".95 .99 .001 .5 2" />
+        <body name="left_little_MCP_Link" pos="0.0018096664856276201 0.00087867560997982597 0.0159859893072852" quat="1 0 0 0">
+          <inertial mass="0.0658" pos="0.00103081685679207 0.0013837753970210699 0.0234830889934214" fullinertia="1.605e-05 1.5739999999999998e-05 4.9300000000000002e-06 1e-08 -4.3000000000000001e-07 2.1e-07" />
+          <joint name="left_little_MCP_joint" type="hinge" axis="0.0571896789757587 0.996482943139 -0.0612460990732217" range="-0.0925 1.583" armature="0.001611" damping="0.024" frictionloss="0.029" />
+          <geom name="left_little_MCP_Link_visual_000_000" type="mesh" mesh="left_mesh_0176" pos="0 0 0" quat="1 0 0 0" rgba="0.71999999999999997 0.73999999999999999 0.78000000000000003 1" group="1" contype="0" conaffinity="0" />
+          <geom name="left_little_MCP_Link_visual_001_000" type="mesh" mesh="left_mesh_0177" pos="0 0 0" quat="1 0 0 0" rgba="0.59999999999999998 0.60999999999999999 0.67000000000000004 1" group="1" contype="0" conaffinity="0" />
+          <geom name="left_little_MCP_Link_visual_002_000" type="mesh" mesh="left_mesh_0178" pos="0 0 0" quat="1 0 0 0" rgba="0.59999999999999998 0.60999999999999999 0.67000000000000004 1" group="1" contype="0" conaffinity="0" />
+          <geom name="left_little_MCP_Link_collision_000_000" type="mesh" mesh="left_mesh_0179" pos="0 0 0" quat="1 0 0 0" rgba="0.71999999999999997 0.73999999999999999 0.76000000000000001 1" group="3" contype="2" conaffinity="3" friction="1 .005 .0001" condim="3" solref=".003 1" solimp=".95 .99 .001 .5 2" />
+          <geom name="left_little_MCP_Link_collision_000_001" type="mesh" mesh="left_mesh_0180" pos="0 0 0" quat="1 0 0 0" rgba="0.71999999999999997 0.73999999999999999 0.76000000000000001 1" group="3" contype="2" conaffinity="3" friction="1 .005 .0001" condim="3" solref=".003 1" solimp=".95 .99 .001 .5 2" />
+          <geom name="left_little_MCP_Link_collision_000_002" type="mesh" mesh="left_mesh_0181" pos="0 0 0" quat="1 0 0 0" rgba="0.71999999999999997 0.73999999999999999 0.76000000000000001 1" group="3" contype="2" conaffinity="3" friction="1 .005 .0001" condim="3" solref=".003 1" solimp=".95 .99 .001 .5 2" />
+          <body name="left_little_PIP_Link" pos="7.9901665564787602e-05 0.00287922592171121 0.046920049692089301" quat="1 0 0 0">
+            <inertial mass="0.0332" pos="0.0029307051912272801 0.00092222947530986102 0.0177466393013321" fullinertia="3.1e-06 2.6199999999999999e-06 2.3599999999999999e-06 1e-08 -9.9999999999999995e-08 0" />
+            <joint name="left_little_PIP_joint" type="hinge" axis="0.0571896789757601 0.996482943138999 -0.0612460990732252" range="-0.1452 1.6001" armature="0.001131" damping="0.019" frictionloss="0.0" />
+            <geom name="left_little_PIP_Link_visual_000_000" type="mesh" mesh="left_mesh_0182" pos="0 0 0" quat="1 0 0 0" rgba="0.71999999999999997 0.73999999999999999 0.78000000000000003 1" group="1" contype="0" conaffinity="0" />
+            <geom name="left_little_PIP_Link_visual_001_000" type="mesh" mesh="left_mesh_0183" pos="0 0 0" quat="1 0 0 0" rgba="0.59999999999999998 0.60999999999999999 0.67000000000000004 1" group="1" contype="0" conaffinity="0" />
+            <geom name="left_little_PIP_Link_visual_002_000" type="mesh" mesh="left_mesh_0184" pos="0 0 0" quat="1 0 0 0" rgba="0.59999999999999998 0.60999999999999999 0.67000000000000004 1" group="1" contype="0" conaffinity="0" />
+            <geom name="left_little_PIP_Link_collision_000_000" type="mesh" mesh="left_mesh_0185" pos="0 0 0" quat="1 0 0 0" rgba="0.71999999999999997 0.73999999999999999 0.76000000000000001 1" group="3" contype="2" conaffinity="3" friction="1 .005 .0001" condim="3" solref=".003 1" solimp=".95 .99 .001 .5 2" />
+            <geom name="left_little_PIP_Link_collision_000_001" type="mesh" mesh="left_mesh_0186" pos="0 0 0" quat="1 0 0 0" rgba="0.71999999999999997 0.73999999999999999 0.76000000000000001 1" group="3" contype="2" conaffinity="3" friction="1 .005 .0001" condim="3" solref=".003 1" solimp=".95 .99 .001 .5 2" />
+            <geom name="left_little_PIP_Link_collision_000_002" type="mesh" mesh="left_mesh_0187" pos="0 0 0" quat="1 0 0 0" rgba="0.71999999999999997 0.73999999999999999 0.76000000000000001 1" group="3" contype="2" conaffinity="3" friction="1 .005 .0001" condim="3" solref=".003 1" solimp=".95 .99 .001 .5 2" />
+            <geom name="left_little_PIP_Link_collision_000_003" type="mesh" mesh="left_mesh_0188" pos="0 0 0" quat="1 0 0 0" rgba="0.71999999999999997 0.73999999999999999 0.76000000000000001 1" group="3" contype="2" conaffinity="3" friction="1 .005 .0001" condim="3" solref=".003 1" solimp=".95 .99 .001 .5 2" />
+            <geom name="left_little_PIP_Link_collision_000_004" type="mesh" mesh="left_mesh_0189" pos="0 0 0" quat="1 0 0 0" rgba="0.71999999999999997 0.73999999999999999 0.76000000000000001 1" group="3" contype="2" conaffinity="3" friction="1 .005 .0001" condim="3" solref=".003 1" solimp=".95 .99 .001 .5 2" />
+            <geom name="left_little_PIP_Link_collision_000_005" type="mesh" mesh="left_mesh_0190" pos="0 0 0" quat="1 0 0 0" rgba="0.71999999999999997 0.73999999999999999 0.76000000000000001 1" group="3" contype="2" conaffinity="3" friction="1 .005 .0001" condim="3" solref=".003 1" solimp=".95 .99 .001 .5 2" />
+            <geom name="left_little_PIP_Link_collision_000_006" type="mesh" mesh="left_mesh_0191" pos="0 0 0" quat="1 0 0 0" rgba="0.71999999999999997 0.73999999999999999 0.76000000000000001 1" group="3" contype="2" conaffinity="3" friction="1 .005 .0001" condim="3" solref=".003 1" solimp=".95 .99 .001 .5 2" />
+            <body name="left_little_DIP_Link" pos="5.1451118970438602e-05 0.00180820433011683 0.0294677909771798" quat="1 0 0 0">
+              <inertial mass="0.011" pos="0.0023939367995295699 0.00091878878155666902 0.0155739237786977" fullinertia="5.9468807430872703e-07 6.2566454930909105e-07 4.7204857816327298e-07 -1.60003558909089e-09 9.5340936363635492e-09 1.11608918181817e-09" />
+              <joint name="left_little_DIP_joint" type="hinge" axis="0.0571896789757549 0.996482943138999 -0.0612460990732302" range="-0.322 1.5978" armature="0.000705" damping="0.022" frictionloss="0.02" />
+              <geom name="left_little_DIP_Link_visual_000_000" type="mesh" mesh="left_mesh_0192" pos="0 0 0" quat="1 0 0 0" rgba="0.59999999999999998 0.60999999999999999 0.67000000000000004 1" group="1" contype="0" conaffinity="0" />
+              <geom name="left_little_DIP_Link_visual_001_000" type="mesh" mesh="left_mesh_0193" pos="0 0 0" quat="1 0 0 0" rgba="0.85999999999999999 0.88 0.92000000000000004 1" group="1" contype="0" conaffinity="0" />
+              <geom name="left_little_DIP_Link_visual_002_000" type="mesh" mesh="left_mesh_0194" pos="0 0 0" quat="1 0 0 0" rgba="0.59999999999999998 0.60999999999999999 0.67000000000000004 1" group="1" contype="0" conaffinity="0" />
+              <geom name="left_little_DIP_Link_collision_000_000" type="mesh" mesh="left_mesh_0195" pos="0 0 0" quat="1 0 0 0" rgba="0.71999999999999997 0.73999999999999999 0.76000000000000001 1" group="3" contype="2" conaffinity="3" friction="1 .005 .0001" condim="3" solref=".003 1" solimp=".95 .99 .001 .5 2" />
+              <geom name="left_little_DIP_Link_collision_000_001" type="mesh" mesh="left_mesh_0196" pos="0 0 0" quat="1 0 0 0" rgba="0.71999999999999997 0.73999999999999999 0.76000000000000001 1" group="3" contype="2" conaffinity="3" friction="1 .005 .0001" condim="3" solref=".003 1" solimp=".95 .99 .001 .5 2" />
+              <geom name="left_little_DIP_Link_collision_000_002" type="mesh" mesh="left_mesh_0197" pos="0 0 0" quat="1 0 0 0" rgba="0.71999999999999997 0.73999999999999999 0.76000000000000001 1" group="3" contype="2" conaffinity="3" friction="1 .005 .0001" condim="3" solref=".003 1" solimp=".95 .99 .001 .5 2" />
+              <geom name="left_little_DIP_Link_collision_000_003" type="mesh" mesh="left_mesh_0198" pos="0 0 0" quat="1 0 0 0" rgba="0.71999999999999997 0.73999999999999999 0.76000000000000001 1" group="3" contype="2" conaffinity="3" friction="1 .005 .0001" condim="3" solref=".003 1" solimp=".95 .99 .001 .5 2" />
+              <geom name="left_little_DIP_Link_collision_000_004" type="mesh" mesh="left_mesh_0199" pos="0 0 0" quat="1 0 0 0" rgba="0.71999999999999997 0.73999999999999999 0.76000000000000001 1" group="3" contype="2" conaffinity="3" friction="1 .005 .0001" condim="3" solref=".003 1" solimp=".95 .99 .001 .5 2" />
+              <geom name="left_little_DIP_Link_collision_000_005" type="mesh" mesh="left_mesh_0200" pos="0 0 0" quat="1 0 0 0" rgba="0.71999999999999997 0.73999999999999999 0.76000000000000001 1" group="3" contype="2" conaffinity="3" friction="1 .005 .0001" condim="3" solref=".003 1" solimp=".95 .99 .001 .5 2" />
+              <body name="left_little_tip_Link" pos="0.0083999999999999995 0.0012185 0.01" quat="1 0 0 0">
+                <site name="left_finger5_tip" pos="0 0 0" quat="1 0 0 0" size=".0015" rgba="0 0 0 0" />
+              </body>
+            </body>
+          </body>
+        </body>
+      </body>
+    </body>
+  </worldbody>
+  <actuator>
+    <general name="left_thumb_CMP_joint_position" joint="left_thumb_CMP_joint" gaintype="fixed" gainprm="23.543234999999999 0 0 0 0 0 0 0 0 0" biastype="affine" biasprm="0 -23.543234999999999 -0.69888399999999995 0 0 0 0 0 0 0" forcelimited="true" forcerange="-0.59299999999999997 0.59299999999999997" ctrllimited="false" />
+    <general name="left_thumb_CMR_joint_position" joint="left_thumb_CMR_joint" gaintype="fixed" gainprm="1.1039300000000001 0 0 0 0 0 0 0 0 0" biastype="affine" biasprm="0 -1.1039300000000001 -0.042304000000000001 0 0 0 0 0 0 0" forcelimited="true" forcerange="-0.59999999999999998 0.59999999999999998" ctrllimited="false" />
+    <general name="left_thumb_MCP_joint_position" joint="left_thumb_MCP_joint" gaintype="fixed" gainprm="7.2220000000000004 0 0 0 0 0 0 0 0 0" biastype="affine" biasprm="0 -7.2220000000000004 -0.193 0 0 0 0 0 0 0" forcelimited="true" forcerange="-0.84599999999999997 0.84599999999999997" ctrllimited="false" />
+    <general name="left_thumb_PIP_joint_position" joint="left_thumb_PIP_joint" gaintype="fixed" gainprm="5.758 0 0 0 0 0 0 0 0 0" biastype="affine" biasprm="0 -5.758 -0.216 0 0 0 0 0 0 0" forcelimited="true" forcerange="-0.84099999999999997 0.84099999999999997" ctrllimited="false" />
+    <general name="left_thumb_DIP_joint_position" joint="left_thumb_DIP_joint" gaintype="fixed" gainprm="5.2350000000000003 0 0 0 0 0 0 0 0 0" biastype="affine" biasprm="0 -5.2350000000000003 -0.17000000000000001 0 0 0 0 0 0 0" forcelimited="true" forcerange="-0.81899999999999995 0.81899999999999995" ctrllimited="false" />
+    <general name="left_index_MPR_joint_position" joint="left_index_MPR_joint" gaintype="fixed" gainprm="21.420000000000002 0 0 0 0 0 0 0 0 0" biastype="affine" biasprm="0 -21.420000000000002 -0.27700000000000002 0 0 0 0 0 0 0" forcelimited="true" forcerange="-1.3220000000000001 1.3220000000000001" ctrllimited="false" />
+    <general name="left_index_MCP_joint_position" joint="left_index_MCP_joint" gaintype="fixed" gainprm="5.444 0 0 0 0 0 0 0 0 0" biastype="affine" biasprm="0 -5.444 -0.11700000000000001 0 0 0 0 0 0 0" forcelimited="true" forcerange="-0.36399999999999999 0.36399999999999999" ctrllimited="false" />
+    <general name="left_index_PIP_joint_position" joint="left_index_PIP_joint" gaintype="fixed" gainprm="6.9489999999999998 0 0 0 0 0 0 0 0 0" biastype="affine" biasprm="0 -6.9489999999999998 -0.14699999999999999 0 0 0 0 0 0 0" forcelimited="true" forcerange="-0.59799999999999998 0.59799999999999998" ctrllimited="false" />
+    <general name="left_index_DIP_joint_position" joint="left_index_DIP_joint" gaintype="fixed" gainprm="6.875 0 0 0 0 0 0 0 0 0" biastype="affine" biasprm="0 -6.875 -0.11 0 0 0 0 0 0 0" forcelimited="true" forcerange="-0.94399999999999995 0.94399999999999995" ctrllimited="false" />
+    <general name="left_middle_MPR_joint_position" joint="left_middle_MPR_joint" gaintype="fixed" gainprm="5.2720000000000002 0 0 0 0 0 0 0 0 0" biastype="affine" biasprm="0 -5.2720000000000002 -0.079000000000000001 0 0 0 0 0 0 0" forcelimited="true" forcerange="-0.59999999999999998 0.59999999999999998" ctrllimited="false" />
+    <general name="left_middle_MCP_joint_position" joint="left_middle_MCP_joint" gaintype="fixed" gainprm="11.656000000000001 0 0 0 0 0 0 0 0 0" biastype="affine" biasprm="0 -11.656000000000001 -0.17000000000000001 0 0 0 0 0 0 0" forcelimited="true" forcerange="-0.84999999999999998 0.84999999999999998" ctrllimited="false" />
+    <general name="left_middle_PIP_joint_position" joint="left_middle_PIP_joint" gaintype="fixed" gainprm="7.79 0 0 0 0 0 0 0 0 0" biastype="affine" biasprm="0 -7.79 -0.13900000000000001 0 0 0 0 0 0 0" forcelimited="true" forcerange="-0.83899999999999997 0.83899999999999997" ctrllimited="false" />
+    <general name="left_middle_DIP_joint_position" joint="left_middle_DIP_joint" gaintype="fixed" gainprm="9.3360000000000003 0 0 0 0 0 0 0 0 0" biastype="affine" biasprm="0 -9.3360000000000003 -0.161 0 0 0 0 0 0 0" forcelimited="true" forcerange="-0.96999999999999997 0.96999999999999997" ctrllimited="false" />
+    <general name="left_ring_MPR_joint_position" joint="left_ring_MPR_joint" gaintype="fixed" gainprm="6.3540000000000001 0 0 0 0 0 0 0 0 0" biastype="affine" biasprm="0 -6.3540000000000001 -0.153 0 0 0 0 0 0 0" forcelimited="true" forcerange="-0.59999999999999998 0.59999999999999998" ctrllimited="false" />
+    <general name="left_ring_MCP_joint_position" joint="left_ring_MCP_joint" gaintype="fixed" gainprm="6.9870000000000001 0 0 0 0 0 0 0 0 0" biastype="affine" biasprm="0 -6.9870000000000001 -0.20200000000000001 0 0 0 0 0 0 0" forcelimited="true" forcerange="-0.83099999999999996 0.83099999999999996" ctrllimited="false" />
+    <general name="left_ring_PIP_joint_position" joint="left_ring_PIP_joint" gaintype="fixed" gainprm="4.6524939999999999 0 0 0 0 0 0 0 0 0" biastype="affine" biasprm="0 -4.6524939999999999 -0.12092700000000001 0 0 0 0 0 0 0" forcelimited="true" forcerange="-0.59999999999999998 0.59999999999999998" ctrllimited="false" />
+    <general name="left_ring_DIP_joint_position" joint="left_ring_DIP_joint" gaintype="fixed" gainprm="9.4909999999999997 0 0 0 0 0 0 0 0 0" biastype="affine" biasprm="0 -9.4909999999999997 -0.29299999999999998 0 0 0 0 0 0 0" forcelimited="true" forcerange="-1.3500000000000001 1.3500000000000001" ctrllimited="false" />
+    <general name="left_little_MPR_joint_position" joint="left_little_MPR_joint" gaintype="fixed" gainprm="6.0919999999999996 0 0 0 0 0 0 0 0 0" biastype="affine" biasprm="0 -6.0919999999999996 -0.122 0 0 0 0 0 0 0" forcelimited="true" forcerange="-0.59999999999999998 0.59999999999999998" ctrllimited="false" />
+    <general name="left_little_MCP_joint_position" joint="left_little_MCP_joint" gaintype="fixed" gainprm="10.584 0 0 0 0 0 0 0 0 0" biastype="affine" biasprm="0 -10.584 -0.112 0 0 0 0 0 0 0" forcelimited="true" forcerange="-0.79500000000000004 0.79500000000000004" ctrllimited="false" />
+    <general name="left_little_PIP_joint_position" joint="left_little_PIP_joint" gaintype="fixed" gainprm="10.225 0 0 0 0 0 0 0 0 0" biastype="affine" biasprm="0 -10.225 -0.17000000000000001 0 0 0 0 0 0 0" forcelimited="true" forcerange="-0.95499999999999996 0.95499999999999996" ctrllimited="false" />
+    <general name="left_little_DIP_joint_position" joint="left_little_DIP_joint" gaintype="fixed" gainprm="5.8959999999999999 0 0 0 0 0 0 0 0 0" biastype="affine" biasprm="0 -5.8959999999999999 -0.115 0 0 0 0 0 0 0" forcelimited="true" forcerange="-0.92900000000000005 0.92900000000000005" ctrllimited="false" />
+  </actuator>
+</mujoco>

@@ -1,0 +1,31 @@
+{
+  "provenance_kind": "gcode_deposition_estimate_not_measurement",
+  "mass_kg": 0.1193521397114578,
+  "center_of_mass_offset_m": [
+    1.132835716678078e-06,
+    -2.2691330140916514e-07,
+    5.889115017157282e-05
+  ],
+  "inertia_about_COM_kg_m2": [
+    [
+      6.138257866731505e-05,
+      -1.6008612863601616e-08,
+      3.1184767628724947e-10
+    ],
+    [
+      -1.6008612863601616e-08,
+      6.135342864020022e-05,
+      4.486650241782556e-10
+    ],
+    [
+      3.1184767628724947e-10,
+      4.486650241782556e-10,
+      6.183784641957195e-05
+    ]
+  ],
+  "edge_m": 0.054,
+  "source_audit": "/home/shuyang/revo3_yaw_fresh/provenance/sim2real_left_review/cube_audit.json",
+  "source_audit_sha256": "ddfe4ab61a0dd64912d74aac6396f60be3526508e2a78479d015b852f5b7a6ef",
+  "density_profile_g_cm3": 1.26,
+  "note": "NominalGcodeestimate, not a scale or inertia measurement. Fullcross terms retained; startup DR remains enabled for training."
+}

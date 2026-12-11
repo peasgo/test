@@ -1,0 +1,1697 @@
+{
+  "state": "passed_CAD_nominal_collision_approximation",
+  "unix": 1794563802.5217493,
+  "source": "/home/shuyang/base_cradle_print.stl",
+  "source_sha256": "0ee6a7cb04a1ebb4b424adfe2cda91a39a3359e5e972dcc9972a62e7540dbcc8",
+  "source_scale_to_m": 0.001,
+  "hull_count": 75,
+  "pieces": [
+    {
+      "file": "assets/fixture_training/base_quarter_000.obj",
+      "role": "bottom_floor_quarter",
+      "source_piece": "assets/fixture_training/000.obj",
+      "partition_halfspace_signs_xy": [
+        -1,
+        -1
+      ],
+      "volume_m3": 1.0083575813406955e-05,
+      "vertices": 100,
+      "faces": 196,
+      "bounds_m": [
+        [
+          0.1,
+          0.065,
+          0.0
+        ],
+        [
+          0.2,
+          0.13,
+          0.00345186236538633
+        ]
+      ],
+      "sha256": "a4ca3e4a6dda1f97ce72d4a794803a223156d94cbc13657fa60d2bc399e8edbe"
+    },
+    {
+      "file": "assets/fixture_training/base_quarter_001.obj",
+      "role": "bottom_floor_quarter",
+      "source_piece": "assets/fixture_training/000.obj",
+      "partition_halfspace_signs_xy": [
+        -1,
+        1
+      ],
+      "volume_m3": 1.1845778624395107e-05,
+      "vertices": 101,
+      "faces": 198,
+      "bounds_m": [
+        [
+          0.1,
+          0.0,
+          0.0
+        ],
+        [
+          0.2,
+          0.065,
+          0.00345186236538633
+        ]
+      ],
+      "sha256": "4bb844e1a5c349926395c0c70595821dbe6780afc93a9a27f90a1af3b49284f7"
+    },
+    {
+      "file": "assets/fixture_training/base_quarter_002.obj",
+      "role": "bottom_floor_quarter",
+      "source_piece": "assets/fixture_training/000.obj",
+      "partition_halfspace_signs_xy": [
+        1,
+        -1
+      ],
+      "volume_m3": 1.6560407653176858e-05,
+      "vertices": 129,
+      "faces": 254,
+      "bounds_m": [
+        [
+          0.0,
+          0.065,
+          0.0
+        ],
+        [
+          0.1,
+          0.13,
+          0.004699999809265
+        ]
+      ],
+      "sha256": "a36fd3a2f4284dc3c2cc55003bdf3bc5f3c151ef1a924171b8f464ec687a1c12"
+    },
+    {
+      "file": "assets/fixture_training/base_quarter_003.obj",
+      "role": "bottom_floor_quarter",
+      "source_piece": "assets/fixture_training/000.obj",
+      "partition_halfspace_signs_xy": [
+        1,
+        1
+      ],
+      "volume_m3": 2.419747758995765e-05,
+      "vertices": 133,
+      "faces": 262,
+      "bounds_m": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.1,
+          0.065,
+          0.004699999809265
+        ]
+      ],
+      "sha256": "4b6a28941b82f74e96932d7760f580617a63f93149848cd23d406841ad91c6c5"
+    },
+    {
+      "file": "assets/fixture_training/001.obj",
+      "role": "upper_plate",
+      "volume_m3": 6.412586507528434e-08,
+      "vertices": 74,
+      "faces": 144,
+      "bounds_m": [
+        [
+          0.024921127319336,
+          0.072540008544922,
+          0.0047
+        ],
+        [
+          0.031883296966553,
+          0.076680168151855,
+          0.008
+        ]
+      ],
+      "sha256": "d444aff0205d6b2f82b63682a2ac3f9ce6c9cbef469d985af936730042bf34ae"
+    },
+    {
+      "file": "assets/fixture_training/002.obj",
+      "role": "upper_plate",
+      "volume_m3": 1.6964170965526085e-06,
+      "vertices": 8,
+      "faces": 12,
+      "bounds_m": [
+        [
+          0.008,
+          0.000800003051758,
+          0.0047
+        ],
+        [
+          0.192,
+          0.00632417678833,
+          0.008
+        ]
+      ],
+      "sha256": "aef84a72b97fe70322914b83eab0a791a24edf1e0745edd4e2f164113fbabb2d"
+    },
+    {
+      "file": "assets/fixture_training/003.obj",
+      "role": "upper_plate",
+      "volume_m3": 1.5387347608449637e-05,
+      "vertices": 62,
+      "faces": 120,
+      "bounds_m": [
+        [
+          0.008,
+          0.089,
+          0.0047
+        ],
+        [
+          0.199199996948242,
+          0.129199996948242,
+          0.008
+        ]
+      ],
+      "sha256": "4f5f8376361eda7adaa41b8c85f36c9f08e47bfcf55c6fa8ee7a28e3b1a0ab67"
+    },
+    {
+      "file": "assets/fixture_training/004.obj",
+      "role": "upper_plate",
+      "volume_m3": 1.2553165783249685e-06,
+      "vertices": 8,
+      "faces": 12,
+      "bounds_m": [
+        [
+          0.060400001525879,
+          0.012740001678467,
+          0.0047
+        ],
+        [
+          0.066621215820312,
+          0.093400001525879,
+          0.008
+        ]
+      ],
+      "sha256": "7bced38322e0d24308dc5075e33d06f80f644d261a239d94c5b1f55d35408d6e"
+    },
+    {
+      "file": "assets/fixture_training/005.obj",
+      "role": "upper_plate",
+      "volume_m3": 6.46376232026001e-08,
+      "vertices": 8,
+      "faces": 12,
+      "bounds_m": [
+        [
+          0.059985694885254,
+          0.071507102966309,
+          0.0047
+        ],
+        [
+          0.066621215820312,
+          0.093400001525879,
+          0.008
+        ]
+      ],
+      "sha256": "ef6e8d3269f2abdf9e3c6f9c5c4c7be1f92c2e5e400cdf9a7168f9f64fb8aa3a"
+    },
+    {
+      "file": "assets/fixture_training/006.obj",
+      "role": "upper_plate",
+      "volume_m3": 1.369854222677902e-07,
+      "vertices": 10,
+      "faces": 16,
+      "bounds_m": [
+        [
+          0.008,
+          0.000800003051758,
+          0.0047
+        ],
+        [
+          0.026043704986572,
+          0.010371555328369,
+          0.008
+        ]
+      ],
+      "sha256": "0cd7fbb3d4e95885a2a36370819bf52c5a4153e666c349709168ccf21c0d76aa"
+    },
+    {
+      "file": "assets/fixture_training/007.obj",
+      "role": "upper_plate",
+      "volume_m3": 6.412583499494481e-08,
+      "vertices": 74,
+      "faces": 144,
+      "bounds_m": [
+        [
+          0.024921127319336,
+          0.006799831390381,
+          0.0047
+        ],
+        [
+          0.031883296966553,
+          0.010939990997314,
+          0.008
+        ]
+      ],
+      "sha256": "16c6c208385dd24baea79d04419c1186c50229ac296a83a045c1aac899491f91"
+    },
+    {
+      "file": "assets/fixture_training/008.obj",
+      "role": "upper_plate",
+      "volume_m3": 4.95316588688107e-08,
+      "vertices": 62,
+      "faces": 120,
+      "bounds_m": [
+        [
+          0.054116703033447,
+          0.007607769012451,
+          0.0047
+        ],
+        [
+          0.059805854797363,
+          0.010939186096191,
+          0.008
+        ]
+      ],
+      "sha256": "1ca9cf2c816c902455d17155fbac9eda1d46bac6d217ea89b6260cd2523a54e6"
+    },
+    {
+      "file": "assets/fixture_training/009.obj",
+      "role": "upper_plate",
+      "volume_m3": 2.528649517248398e-07,
+      "vertices": 12,
+      "faces": 20,
+      "bounds_m": [
+        [
+          0.029506141662598,
+          0.005379653930664,
+          0.0047
+        ],
+        [
+          0.056533897399902,
+          0.008340000152588,
+          0.008
+        ]
+      ],
+      "sha256": "0fa1cde09987434d3b998fab3c9fe4f26cd416fe2263a93fb0fe70b59cbe97d2"
+    },
+    {
+      "file": "assets/fixture_training/010.obj",
+      "role": "upper_plate",
+      "volume_m3": 1.3366364391954733e-08,
+      "vertices": 6,
+      "faces": 8,
+      "bounds_m": [
+        [
+          0.000800003051758,
+          0.071486656188965,
+          0.0047
+        ],
+        [
+          0.023713233947754,
+          0.122,
+          0.008
+        ]
+      ],
+      "sha256": "2c5f729597fdc3f7c51925c211eac5e4f9fd9219d664f283e15bb26f3040d303"
+    },
+    {
+      "file": "assets/fixture_training/011.obj",
+      "role": "upper_plate",
+      "volume_m3": 1.229043258632908e-08,
+      "vertices": 6,
+      "faces": 8,
+      "bounds_m": [
+        [
+          0.000800003051758,
+          0.071239112854004,
+          0.0047
+        ],
+        [
+          0.023663814544678,
+          0.122,
+          0.008
+        ]
+      ],
+      "sha256": "0bede3d147857e3ad54e7cdd1b54d0ba0cf08b4635cc3cf37e68e720b78e10d6"
+    },
+    {
+      "file": "assets/fixture_training/012.obj",
+      "role": "upper_plate",
+      "volume_m3": 3.487539967531156e-07,
+      "vertices": 10,
+      "faces": 16,
+      "bounds_m": [
+        [
+          0.000800003051758,
+          0.072672523498535,
+          0.0047
+        ],
+        [
+          0.026107345581055,
+          0.122,
+          0.008
+        ]
+      ],
+      "sha256": "10ce7fc723343ee6b1adf4df8dbafdec3f91708b0fee67cc68076921ec0f3183"
+    },
+    {
+      "file": "assets/fixture_training/013.obj",
+      "role": "upper_plate",
+      "volume_m3": 1.1168273334461783e-08,
+      "vertices": 6,
+      "faces": 8,
+      "bounds_m": [
+        [
+          0.000800003051758,
+          0.070989959716797,
+          0.0047
+        ],
+        [
+          0.023628398895264,
+          0.122,
+          0.008
+        ]
+      ],
+      "sha256": "cd1c4650fc8a03820a21abee1fb335da3d208a71e3465aab1b21f49ec677baa6"
+    },
+    {
+      "file": "assets/fixture_training/014.obj",
+      "role": "upper_plate",
+      "volume_m3": 1.0410709037328171e-08,
+      "vertices": 6,
+      "faces": 8,
+      "bounds_m": [
+        [
+          0.060370010375977,
+          0.012227138519287,
+          0.0047
+        ],
+        [
+          0.0865,
+          0.029109092712402,
+          0.008
+        ]
+      ],
+      "sha256": "999b3cd9ab91e7df813def5caf094bd95bfd70cbf3e790391ac79bdc73d5e689"
+    },
+    {
+      "file": "assets/fixture_training/015.obj",
+      "role": "upper_plate",
+      "volume_m3": 2.2118639269520785e-07,
+      "vertices": 8,
+      "faces": 12,
+      "bounds_m": [
+        [
+          0.059996421813965,
+          0.006859607696533,
+          0.0047
+        ],
+        [
+          0.0865,
+          0.029109092712402,
+          0.008
+        ]
+      ],
+      "sha256": "b9b3e00596526e883f55a7f3869acd865e55d270689b4c7c586a82843da856d2"
+    },
+    {
+      "file": "assets/fixture_training/016.obj",
+      "role": "upper_plate",
+      "volume_m3": 5.477654382038823e-07,
+      "vertices": 8,
+      "faces": 12,
+      "bounds_m": [
+        [
+          0.06039249420166,
+          0.012483131408691,
+          0.0047
+        ],
+        [
+          0.0865,
+          0.029109092712402,
+          0.008
+        ]
+      ],
+      "sha256": "c26f8ea39361a10a20f44b73e6aaacb6ee15c80657f0064f43eefa27436fc1ae"
+    },
+    {
+      "file": "assets/fixture_training/017.obj",
+      "role": "upper_plate",
+      "volume_m3": 4.9531667160986274e-08,
+      "vertices": 62,
+      "faces": 120,
+      "bounds_m": [
+        [
+          0.054116703033447,
+          0.072540809631348,
+          0.0047
+        ],
+        [
+          0.059805854797363,
+          0.075872230529785,
+          0.008
+        ]
+      ],
+      "sha256": "7f5acb5484b02e4dcca7a4ffaa5faf0456e19b0e3627c2fabde1123717843771"
+    },
+    {
+      "file": "assets/fixture_training/018.obj",
+      "role": "upper_plate",
+      "volume_m3": 1.536874721160505e-08,
+      "vertices": 6,
+      "faces": 8,
+      "bounds_m": [
+        [
+          0.000800003051758,
+          0.071973709106445,
+          0.0047
+        ],
+        [
+          0.023853404998779,
+          0.122,
+          0.008
+        ]
+      ],
+      "sha256": "f40a3558a89881a0887f0e3bffa87f739e20c19b7cdc80a891a0d57c86e66465"
+    },
+    {
+      "file": "assets/fixture_training/019.obj",
+      "role": "upper_plate",
+      "volume_m3": 1.000464747864495e-08,
+      "vertices": 6,
+      "faces": 8,
+      "bounds_m": [
+        [
+          0.000800003051758,
+          0.07073999786377,
+          0.0047
+        ],
+        [
+          0.023607105255127,
+          0.122,
+          0.008
+        ]
+      ],
+      "sha256": "2747459975dbceb6e61c30ef3bb67864771b82be22d180c728684d07666b8087"
+    },
+    {
+      "file": "assets/fixture_training/020.obj",
+      "role": "upper_plate",
+      "volume_m3": 6.470638557357747e-06,
+      "vertices": 8,
+      "faces": 12,
+      "bounds_m": [
+        [
+          0.000800003051758,
+          0.008,
+          0.0047
+        ],
+        [
+          0.023599998474121,
+          0.122,
+          0.008
+        ]
+      ],
+      "sha256": "59b0bb2ed969d9fa8864f4753acb65c798ed7741d35c93d46d8fe6f2410b9e14"
+    },
+    {
+      "file": "assets/fixture_training/021.obj",
+      "role": "upper_plate",
+      "volume_m3": 1.714929767110739e-08,
+      "vertices": 6,
+      "faces": 8,
+      "bounds_m": [
+        [
+          0.000800003051758,
+          0.072444839477539,
+          0.0047
+        ],
+        [
+          0.024047107696533,
+          0.122,
+          0.008
+        ]
+      ],
+      "sha256": "5b3e0a3d8d1a00e1d8f0b10a96e3c631b83915ecb6560f910efe06890d416cdb"
+    },
+    {
+      "file": "assets/fixture_training/022.obj",
+      "role": "upper_plate",
+      "volume_m3": 1.628824923441258e-08,
+      "vertices": 6,
+      "faces": 8,
+      "bounds_m": [
+        [
+          0.000800003051758,
+          0.072211654663086,
+          0.0047
+        ],
+        [
+          0.023943706512451,
+          0.122,
+          0.008
+        ]
+      ],
+      "sha256": "4ecfab9372e02759a5ba0600ffaf92ccadb9d9f472f9cf53ccd00bc0e54f379e"
+    },
+    {
+      "file": "assets/fixture_training/023.obj",
+      "role": "upper_plate",
+      "volume_m3": 1.4394041444668936e-08,
+      "vertices": 6,
+      "faces": 8,
+      "bounds_m": [
+        [
+          0.000800003051758,
+          0.071731781005859,
+          0.0047
+        ],
+        [
+          0.023776500701904,
+          0.122,
+          0.008
+        ]
+      ],
+      "sha256": "e4a2559a306189490eaad3369f7fbab9c2d263d717b94b72598f4aa6360c19c4"
+    },
+    {
+      "file": "assets/fixture_training/024.obj",
+      "role": "upper_plate",
+      "volume_m3": 3.824969464458661e-07,
+      "vertices": 60,
+      "faces": 116,
+      "bounds_m": [
+        [
+          0.000800003051758,
+          0.000800003051758,
+          0.0047
+        ],
+        [
+          0.023607105255127,
+          0.012740001678467,
+          0.008
+        ]
+      ],
+      "sha256": "e34dd8be02e4e3803f9585981cfda7cb6331f3b504e14f2168f8c16185c3c50f"
+    },
+    {
+      "file": "assets/fixture_training/025.obj",
+      "role": "upper_plate",
+      "volume_m3": 1.2385045509458489e-05,
+      "vertices": 64,
+      "faces": 124,
+      "bounds_m": [
+        [
+          0.058029918670654,
+          0.000800003051758,
+          0.0047
+        ],
+        [
+          0.199199996948242,
+          0.041,
+          0.008
+        ]
+      ],
+      "sha256": "7cc2736127c24c1c08ca9b5ed2b190874368836b69e043b8c979224067915c98"
+    },
+    {
+      "file": "assets/fixture_training/026.obj",
+      "role": "upper_plate",
+      "volume_m3": 1.6578897485733527e-06,
+      "vertices": 6,
+      "faces": 8,
+      "bounds_m": [
+        [
+          0.0865,
+          0.089,
+          0.0047
+        ],
+        [
+          0.171,
+          0.100890907287598,
+          0.008
+        ]
+      ],
+      "sha256": "b9578747e2179d8640736643ec77b19184dd5c4053a0dc7847c74fa08531520a"
+    },
+    {
+      "file": "assets/fixture_training/027.obj",
+      "role": "upper_plate",
+      "volume_m3": 7.5378591842650904e-06,
+      "vertices": 8,
+      "faces": 12,
+      "bounds_m": [
+        [
+          0.171,
+          0.008,
+          0.0047
+        ],
+        [
+          0.199199996948242,
+          0.122,
+          0.008
+        ]
+      ],
+      "sha256": "f87a4efe35e0e4090433e57bc11139add397b02c74e505976c78daebe15a312b"
+    },
+    {
+      "file": "assets/fixture_training/028.obj",
+      "role": "upper_plate",
+      "volume_m3": 1.6578897485733516e-06,
+      "vertices": 6,
+      "faces": 8,
+      "bounds_m": [
+        [
+          0.0865,
+          0.029109092712402,
+          0.0047
+        ],
+        [
+          0.171,
+          0.041,
+          0.008
+        ]
+      ],
+      "sha256": "20096056a616e546af9265e346055e0007c9f1876d1cbe6ad45ccac0c2abe786"
+    },
+    {
+      "file": "assets/fixture_training/029.obj",
+      "role": "upper_plate",
+      "volume_m3": 7.807800000000002e-06,
+      "vertices": 8,
+      "faces": 12,
+      "bounds_m": [
+        [
+          0.0865,
+          0.051,
+          0.0047
+        ],
+        [
+          0.171,
+          0.079,
+          0.008
+        ]
+      ],
+      "sha256": "b17b7a2295469fd93f61b805a98a24e48270735f5c6da5202df8761b576b7ef4"
+    },
+    {
+      "file": "assets/fixture_training/030.obj",
+      "role": "upper_plate",
+      "volume_m3": 6.6675544296144005e-06,
+      "vertices": 70,
+      "faces": 136,
+      "bounds_m": [
+        [
+          0.000800003051758,
+          0.075139999389648,
+          0.0047
+        ],
+        [
+          0.066621215820312,
+          0.129199996948242,
+          0.008
+        ]
+      ],
+      "sha256": "0acde66e490c5460bb518d78e6fd9132838f4fd02adda0cd8a66e5a01e64f2ba"
+    },
+    {
+      "file": "assets/fixture_training/031.obj",
+      "role": "upper_plate",
+      "volume_m3": 9.285379680841749e-07,
+      "vertices": 6,
+      "faces": 8,
+      "bounds_m": [
+        [
+          0.008,
+          0.100890907287598,
+          0.0047
+        ],
+        [
+          0.0865,
+          0.129199996948242,
+          0.008
+        ]
+      ],
+      "sha256": "fd9c6a3f8c856a8dd68669a4f7d89537acbe04ea9f058bdb8db453fe34563f43"
+    },
+    {
+      "file": "assets/fixture_training/032.obj",
+      "role": "neck_safe_ring_prism",
+      "volume_m3": 3.6703294886293163e-06,
+      "vertices": 12,
+      "faces": 20,
+      "bounds_m": [
+        [
+          0.0705,
+          0.0291093109,
+          0.008001
+        ],
+        [
+          0.0865,
+          0.052299925,
+          0.0225481197
+        ]
+      ],
+      "sha256": "0e54d497454c05e05b9a7307ff0b9e9c20cfca5a3ba61e21917a784564a79542"
+    },
+    {
+      "file": "assets/fixture_training/033.obj",
+      "role": "neck_safe_ring_prism",
+      "volume_m3": 1.4932101159945843e-06,
+      "vertices": 22,
+      "faces": 40,
+      "bounds_m": [
+        [
+          0.0705,
+          0.0325999985,
+          0.0325587974
+        ],
+        [
+          0.0865,
+          0.0388126907,
+          0.0501934065
+        ]
+      ],
+      "sha256": "45c4bee94172623e8364915a04353435d26d8d7e8005f7541c3187c3a6419107"
+    },
+    {
+      "file": "assets/fixture_training/034.obj",
+      "role": "neck_safe_ring_prism",
+      "volume_m3": 4.997169946777293e-06,
+      "vertices": 8,
+      "faces": 12,
+      "bounds_m": [
+        [
+          0.0705,
+          0.0504078258,
+          0.008001
+        ],
+        [
+          0.0865,
+          0.0795921716,
+          0.0197737256
+        ]
+      ],
+      "sha256": "f1e8b38783352d55e2ec95aa83fe59c7792c5c66add4168583b6c21ab5c7cbe1"
+    },
+    {
+      "file": "assets/fixture_training/035.obj",
+      "role": "neck_safe_ring_prism",
+      "volume_m3": 5.67812738233487e-07,
+      "vertices": 26,
+      "faces": 48,
+      "bounds_m": [
+        [
+          0.0705,
+          0.080628624,
+          0.0582170708
+        ],
+        [
+          0.0865,
+          0.0881116941,
+          0.0659270656
+        ]
+      ],
+      "sha256": "22c8f83a78aa4be3f68a3ed013a8e4df4e24a14ee110e48c001a25a832127741"
+    },
+    {
+      "file": "assets/fixture_training/036.obj",
+      "role": "neck_safe_ring_prism",
+      "volume_m3": 5.678125000642946e-07,
+      "vertices": 24,
+      "faces": 44,
+      "bounds_m": [
+        [
+          0.0705,
+          0.0339269542,
+          0.0514011421
+        ],
+        [
+          0.0865,
+          0.0418753777,
+          0.0595001812
+        ]
+      ],
+      "sha256": "e0db13c988f7ab4df68e67d6696553eb07216b63ba0c47e5aec177daf93d8abc"
+    },
+    {
+      "file": "assets/fixture_training/037.obj",
+      "role": "neck_safe_ring_prism",
+      "volume_m3": 2.9741857277729845e-07,
+      "vertices": 14,
+      "faces": 24,
+      "bounds_m": [
+        [
+          0.0705,
+          0.0329700125,
+          0.0488310738
+        ],
+        [
+          0.0865,
+          0.039528868,
+          0.0535444875
+        ]
+      ],
+      "sha256": "c9604aea082e0d5e943cf6ed8f6ad30ed65f457df7d8b799a15ce0a16487e629"
+    },
+    {
+      "file": "assets/fixture_training/038.obj",
+      "role": "neck_safe_ring_prism",
+      "volume_m3": 1.4932102492918702e-06,
+      "vertices": 16,
+      "faces": 28,
+      "bounds_m": [
+        [
+          0.0705,
+          0.0911873093,
+          0.0325587974
+        ],
+        [
+          0.0865,
+          0.0974000015,
+          0.0501934065
+        ]
+      ],
+      "sha256": "3fd1525b57744d5db4a07c41438c7b0c0165346afa26775edbd623e8a7725b68"
+    },
+    {
+      "file": "assets/fixture_training/039.obj",
+      "role": "neck_safe_ring_prism",
+      "volume_m3": 2.775440756010576e-07,
+      "vertices": 8,
+      "faces": 12,
+      "bounds_m": [
+        [
+          0.0705,
+          0.0768477479,
+          0.008001
+        ],
+        [
+          0.0865,
+          0.0818743062,
+          0.0203362359
+        ]
+      ],
+      "sha256": "d1445c1616bdf42e292a311fa52abee6a965b24b17be9e63b685d4c2e157bc99"
+    },
+    {
+      "file": "assets/fixture_training/040.obj",
+      "role": "neck_safe_ring_prism",
+      "volume_m3": 3.658940965004451e-06,
+      "vertices": 12,
+      "faces": 20,
+      "bounds_m": [
+        [
+          0.0705,
+          0.0776073468,
+          0.008001
+        ],
+        [
+          0.0865,
+          0.1008906891,
+          0.0224343734
+        ]
+      ],
+      "sha256": "871fab19b503f4a2420ed88ddb98b9d72d999a8d8908d7628120b605d528544e"
+    },
+    {
+      "file": "assets/fixture_training/041.obj",
+      "role": "neck_safe_ring_prism",
+      "volume_m3": 9.175027904298748e-08,
+      "vertices": 6,
+      "faces": 8,
+      "bounds_m": [
+        [
+          0.0705,
+          0.0305999985,
+          0.014833333
+        ],
+        [
+          0.0865,
+          0.0440131306,
+          0.0230516542
+        ]
+      ],
+      "sha256": "896fca214a6676583875ef8b4d235dadb541abc646b18a3df434ea25ece9c30e"
+    },
+    {
+      "file": "assets/fixture_training/042.obj",
+      "role": "neck_safe_ring_prism",
+      "volume_m3": 2.7138493986680006e-07,
+      "vertices": 8,
+      "faces": 12,
+      "bounds_m": [
+        [
+          0.0705,
+          0.0481084214,
+          0.008001
+        ],
+        [
+          0.0865,
+          0.0529733319,
+          0.020341864
+        ]
+      ],
+      "sha256": "a3a773eb3cf2add5358327783dce42ada27a9b89ef4d7f8fcaa66232968ec7f1"
+    },
+    {
+      "file": "assets/fixture_training/043.obj",
+      "role": "neck_safe_ring_prism",
+      "volume_m3": 4.928903741816424e-07,
+      "vertices": 22,
+      "faces": 40,
+      "bounds_m": [
+        [
+          0.0705,
+          0.0374966366,
+          0.055399025
+        ],
+        [
+          0.0865,
+          0.0451018164,
+          0.0632815305
+        ]
+      ],
+      "sha256": "b8933090cbe002204a2eff0bf6861ed1142f24bd074f43a6f0db239baed12c71"
+    },
+    {
+      "file": "assets/fixture_training/044.obj",
+      "role": "neck_safe_ring_prism",
+      "volume_m3": 3.907326745757812e-08,
+      "vertices": 8,
+      "faces": 12,
+      "bounds_m": [
+        [
+          0.0705,
+          0.0798310776,
+          0.0600226288
+        ],
+        [
+          0.0865,
+          0.0816918714,
+          0.0659270656
+        ]
+      ],
+      "sha256": "240ce03193ec4926c811fe3842a670351a15e4566b6a49af773bee29b3bb9a4b"
+    },
+    {
+      "file": "assets/fixture_training/045.obj",
+      "role": "neck_safe_ring_prism",
+      "volume_m3": 5.678123664438274e-07,
+      "vertices": 26,
+      "faces": 48,
+      "bounds_m": [
+        [
+          0.0705,
+          0.086399025,
+          0.0535949423
+        ],
+        [
+          0.0865,
+          0.0945487318,
+          0.0619238324
+        ]
+      ],
+      "sha256": "2a6ab577d67ea4b0ba061856d6981d8339310470f44efe37641cc25ba5b4e07e"
+    },
+    {
+      "file": "assets/fixture_training/046.obj",
+      "role": "neck_safe_ring_prism",
+      "volume_m3": 1.098929922758782e-08,
+      "vertices": 6,
+      "faces": 8,
+      "bounds_m": [
+        [
+          0.0705,
+          0.0894041128,
+          0.0534000015
+        ],
+        [
+          0.0865,
+          0.0945487318,
+          0.0566784889
+        ]
+      ],
+      "sha256": "4353105b7b6b0cbfc21029942accfbc7d9165229c79728915f3c6cc92c988540"
+    },
+    {
+      "file": "assets/fixture_training/047.obj",
+      "role": "neck_safe_ring_prism",
+      "volume_m3": 7.497213602935076e-07,
+      "vertices": 10,
+      "faces": 16,
+      "bounds_m": [
+        [
+          0.0705,
+          0.0305999985,
+          0.0280599003
+        ],
+        [
+          0.0865,
+          0.0397428131,
+          0.036
+        ]
+      ],
+      "sha256": "a8bded1b3254f12e0424a56f1cf7f670432300aac403a06441cd8ad5a696d8f5"
+    },
+    {
+      "file": "assets/fixture_training/048.obj",
+      "role": "neck_safe_ring_prism",
+      "volume_m3": 5.678125047190296e-07,
+      "vertices": 26,
+      "faces": 48,
+      "bounds_m": [
+        [
+          0.0705,
+          0.0418883086,
+          0.0582170708
+        ],
+        [
+          0.0865,
+          0.049371376,
+          0.0659270656
+        ]
+      ],
+      "sha256": "c121147c1ce226a0429f6f11ce94cb980096ccdaa09e9daf1bd5f9eeb2d679ed"
+    },
+    {
+      "file": "assets/fixture_training/049.obj",
+      "role": "neck_safe_ring_prism",
+      "volume_m3": 9.474259416277607e-08,
+      "vertices": 6,
+      "faces": 8,
+      "bounds_m": [
+        [
+          0.0705,
+          0.0305999985,
+          0.0266060848
+        ],
+        [
+          0.0865,
+          0.0404721336,
+          0.0300468749
+        ]
+      ],
+      "sha256": "cc78b364a0dcfc0fa382bd7b60411cd88b4a0e785327850a3481dcb50a205ba4"
+    },
+    {
+      "file": "assets/fixture_training/050.obj",
+      "role": "neck_safe_ring_prism",
+      "volume_m3": 1.742323895564147e-06,
+      "vertices": 8,
+      "faces": 12,
+      "bounds_m": [
+        [
+          0.0705,
+          0.0867828118,
+          0.014833333
+        ],
+        [
+          0.0865,
+          0.0994000015,
+          0.0300468749
+        ]
+      ],
+      "sha256": "e467c4673ef95e3d5ede897ed399c6bd1f5229cd0d496ec551f577148e94c3f0"
+    },
+    {
+      "file": "assets/fixture_training/051.obj",
+      "role": "neck_safe_ring_prism",
+      "volume_m3": 1.4158889914081215e-07,
+      "vertices": 6,
+      "faces": 8,
+      "bounds_m": [
+        [
+          0.0705,
+          0.0858453929,
+          0.014833333
+        ],
+        [
+          0.0865,
+          0.0994000015,
+          0.023214422
+        ]
+      ],
+      "sha256": "09b1f01121e784a72e6c321e2f200487540dc2bbe633e6358169aae1f16dadce"
+    },
+    {
+      "file": "assets/fixture_training/052.obj",
+      "role": "neck_safe_ring_prism",
+      "volume_m3": 5.678127573804372e-07,
+      "vertices": 26,
+      "faces": 48,
+      "bounds_m": [
+        [
+          0.0705,
+          0.089524353,
+          0.0490553848
+        ],
+        [
+          0.0865,
+          0.0970299885,
+          0.0566784889
+        ]
+      ],
+      "sha256": "cebe3658c631ec886382a9b30900127c152a710ddba3b9e283a55a0ac5663264"
+    },
+    {
+      "file": "assets/fixture_training/053.obj",
+      "role": "neck_safe_ring_prism",
+      "volume_m3": 1.758179571257827e-06,
+      "vertices": 8,
+      "faces": 12,
+      "bounds_m": [
+        [
+          0.0705,
+          0.0305999985,
+          0.014833333
+        ],
+        [
+          0.0865,
+          0.0434019912,
+          0.0300468749
+        ]
+      ],
+      "sha256": "48ab9b51e19ea4b50c8fac5f7543020f7598fc29a31ce33692c5247cae70faad"
+    },
+    {
+      "file": "assets/fixture_training/054.obj",
+      "role": "neck_safe_ring_prism",
+      "volume_m3": 2.3009105277462028e-07,
+      "vertices": 12,
+      "faces": 20,
+      "bounds_m": [
+        [
+          0.0705,
+          0.0483081259,
+          0.0600226288
+        ],
+        [
+          0.0865,
+          0.0517859726,
+          0.0662932878
+        ]
+      ],
+      "sha256": "489a28102e55a2ff16b56a2e93b97543bd865c766477fa21aee0b7dc97bd414e"
+    },
+    {
+      "file": "assets/fixture_training/055.obj",
+      "role": "neck_safe_ring_prism",
+      "volume_m3": 8.173192067073246e-08,
+      "vertices": 6,
+      "faces": 8,
+      "bounds_m": [
+        [
+          0.0705,
+          0.0896363676,
+          0.0268075461
+        ],
+        [
+          0.0865,
+          0.0994000015,
+          0.0300468749
+        ]
+      ],
+      "sha256": "771ae3e528b2c1285bd4366360c759bd24601a0e91e7d1091c0790173979ea2f"
+    },
+    {
+      "file": "assets/fixture_training/056.obj",
+      "role": "neck_safe_ring_prism",
+      "volume_m3": 1.0989404482379832e-08,
+      "vertices": 6,
+      "faces": 8,
+      "bounds_m": [
+        [
+          0.0705,
+          0.0911409929,
+          0.0488310738
+        ],
+        [
+          0.0865,
+          0.0970299885,
+          0.0501934065
+        ]
+      ],
+      "sha256": "21bbd5d4c2096b11528878c151893027f7e0fb634fa4943cd32c0382b57243e1"
+    },
+    {
+      "file": "assets/fixture_training/057.obj",
+      "role": "neck_safe_ring_prism",
+      "volume_m3": 7.497213602935078e-07,
+      "vertices": 10,
+      "faces": 16,
+      "bounds_m": [
+        [
+          0.0705,
+          0.0902571869,
+          0.0280599003
+        ],
+        [
+          0.0865,
+          0.0994000015,
+          0.036
+        ]
+      ],
+      "sha256": "ff42d053df301c1c2a86740f463b04b0186e3bc01e99b51cd0b3d565cf9d58b8"
+    },
+    {
+      "file": "assets/fixture_training/058.obj",
+      "role": "neck_safe_ring_prism",
+      "volume_m3": 2.0134244030171429e-07,
+      "vertices": 12,
+      "faces": 20,
+      "bounds_m": [
+        [
+          0.0705,
+          0.0848981836,
+          0.0571246223
+        ],
+        [
+          0.0865,
+          0.0899990888,
+          0.0632815305
+        ]
+      ],
+      "sha256": "10c5bccb627bb3473026e2e72a6f0259156d161af13b9b0f888eae6271494c1c"
+    },
+    {
+      "file": "assets/fixture_training/059.obj",
+      "role": "neck_safe_ring_prism",
+      "volume_m3": 2.890585329863876e-06,
+      "vertices": 22,
+      "faces": 40,
+      "bounds_m": [
+        [
+          0.0705,
+          0.0506040992,
+          0.0601873093
+        ],
+        [
+          0.0865,
+          0.0816918714,
+          0.0664000015
+        ]
+      ],
+      "sha256": "8d36a355baf4d355962e64d9589a26fff900a3a91e3952e07debcf061bf282a0"
+    },
+    {
+      "file": "assets/fixture_training/060.obj",
+      "role": "authored_rear_rail_wedge",
+      "volume_m3": 2.390589928627014e-07,
+      "vertices": 8,
+      "faces": 12,
+      "bounds_m": [
+        [
+          0.08650000000000001,
+          0.041,
+          0.008
+        ],
+        [
+          0.09,
+          0.051000000000000004,
+          0.014902426719665528
+        ]
+      ],
+      "sha256": "02336aa7fff7fdaf77e5d96266fb221e64d1d99fed7580f7909c52547aa21061"
+    },
+    {
+      "file": "assets/fixture_training/061.obj",
+      "role": "authored_rear_rail_wedge",
+      "volume_m3": 2.3905899286270244e-07,
+      "vertices": 8,
+      "faces": 12,
+      "bounds_m": [
+        [
+          0.08650000000000001,
+          0.079,
+          0.008
+        ],
+        [
+          0.09,
+          0.089,
+          0.014902426719665528
+        ]
+      ],
+      "sha256": "6c88bd7649ffe6a66a2113a9ace2cd6d69c4c6e9a8db22229d07113c0486ab62"
+    },
+    {
+      "file": "assets/fixture_training/062.obj",
+      "role": "authored_rear_rail_wedge",
+      "volume_m3": 1.681000156402588e-06,
+      "vertices": 8,
+      "faces": 12,
+      "bounds_m": [
+        [
+          0.13,
+          0.041,
+          0.008
+        ],
+        [
+          0.171,
+          0.051000000000000004,
+          0.012100000381469727
+        ]
+      ],
+      "sha256": "22d18ccd1094f79951425b928a6f1d9bd170b48d3664a411655995d2dfb47ca9"
+    },
+    {
+      "file": "assets/fixture_training/063.obj",
+      "role": "authored_rear_rail_wedge",
+      "volume_m3": 8.700000762939457e-07,
+      "vertices": 8,
+      "faces": 12,
+      "bounds_m": [
+        [
+          0.11,
+          0.041,
+          0.008
+        ],
+        [
+          0.13,
+          0.051000000000000004,
+          0.012600000381469727
+        ]
+      ],
+      "sha256": "519747112a2ec9bc098ba7c1d2dd7040f341eefe23a7cdfa2f5f99e701b9c0bf"
+    },
+    {
+      "file": "assets/fixture_training/064.obj",
+      "role": "authored_rear_rail_wedge",
+      "volume_m3": 5.258900642395015e-07,
+      "vertices": 8,
+      "faces": 12,
+      "bounds_m": [
+        [
+          0.1,
+          0.041,
+          0.008
+        ],
+        [
+          0.11,
+          0.051000000000000004,
+          0.013917800903320314
+        ]
+      ],
+      "sha256": "6b102dbcf40544644485109def69a92c03bdbab35b32ddf696cfc956dea24bb5"
+    },
+    {
+      "file": "assets/fixture_training/065.obj",
+      "role": "authored_rear_rail_wedge",
+      "volume_m3": 2.9589004516601585e-07,
+      "vertices": 8,
+      "faces": 12,
+      "bounds_m": [
+        [
+          0.095,
+          0.041,
+          0.008
+        ],
+        [
+          0.1,
+          0.051000000000000004,
+          0.013917800903320314
+        ]
+      ],
+      "sha256": "2fcee07497e604655e0d99890615bd2c9e433555c7a7659d9427c0dfddf1fed3"
+    },
+    {
+      "file": "assets/fixture_training/066.obj",
+      "role": "authored_rear_rail_wedge",
+      "volume_m3": 3.168972015380866e-07,
+      "vertices": 8,
+      "faces": 12,
+      "bounds_m": [
+        [
+          0.09,
+          0.041,
+          0.008
+        ],
+        [
+          0.095,
+          0.051000000000000004,
+          0.014758087158203126
+        ]
+      ],
+      "sha256": "fec1c2fe84ce2f960d31a8a76ee9f89566a4d7655da74e362c17eee969420ae3"
+    },
+    {
+      "file": "assets/fixture_training/067.obj",
+      "role": "authored_rear_rail_wedge",
+      "volume_m3": 1.681000156402587e-06,
+      "vertices": 8,
+      "faces": 12,
+      "bounds_m": [
+        [
+          0.13,
+          0.079,
+          0.008
+        ],
+        [
+          0.171,
+          0.089,
+          0.012100000381469727
+        ]
+      ],
+      "sha256": "18b2bee7dbc3f1630250757df5a8808ce26e5f77982aac7070b11997ed70e1a2"
+    },
+    {
+      "file": "assets/fixture_training/068.obj",
+      "role": "authored_rear_rail_wedge",
+      "volume_m3": 8.700000762939453e-07,
+      "vertices": 8,
+      "faces": 12,
+      "bounds_m": [
+        [
+          0.11,
+          0.079,
+          0.008
+        ],
+        [
+          0.13,
+          0.089,
+          0.012600000381469727
+        ]
+      ],
+      "sha256": "6b684e6e9b90d7ffa8b81dbb592848e931f21abae3d6673ae4b5d38b8f99e8e4"
+    },
+    {
+      "file": "assets/fixture_training/069.obj",
+      "role": "authored_rear_rail_wedge",
+      "volume_m3": 5.258900642395007e-07,
+      "vertices": 8,
+      "faces": 12,
+      "bounds_m": [
+        [
+          0.1,
+          0.079,
+          0.008
+        ],
+        [
+          0.11,
+          0.089,
+          0.013917800903320314
+        ]
+      ],
+      "sha256": "e6d95287f79262345eb9e50c6932c954acdbcb700ac65469eac6053cc0b95c33"
+    },
+    {
+      "file": "assets/fixture_training/070.obj",
+      "role": "authored_rear_rail_wedge",
+      "volume_m3": 2.9589004516601585e-07,
+      "vertices": 8,
+      "faces": 12,
+      "bounds_m": [
+        [
+          0.095,
+          0.079,
+          0.008
+        ],
+        [
+          0.1,
+          0.089,
+          0.013917800903320314
+        ]
+      ],
+      "sha256": "644fc9a22ba76af877e2f410a65c541cbdb929f614f2e6c63fa2c461e6c08572"
+    },
+    {
+      "file": "assets/fixture_training/071.obj",
+      "role": "authored_rear_rail_wedge",
+      "volume_m3": 3.168972015380862e-07,
+      "vertices": 8,
+      "faces": 12,
+      "bounds_m": [
+        [
+          0.09,
+          0.079,
+          0.008
+        ],
+        [
+          0.095,
+          0.089,
+          0.014758087158203126
+        ]
+      ],
+      "sha256": "75a07a1359ac26392b0e1e585293b2df2b877c429e07191f8b91366ed451920d"
+    }
+  ],
+  "role_counts": {
+    "bottom_floor_quarter": 4,
+    "upper_plate": 31,
+    "neck_safe_ring_prism": 28,
+    "authored_rear_rail_wedge": 12
+  },
+  "protected_raw_aperture_inset_m": 0.0002,
+  "build_elapsed_seconds": 31.374452829360962,
+  "refinement": "Removed4broad approximate foot/rail hulls. Rear rails use source-authored convex planar top facets extruded vertically to the upper plate. Steep front toe outside the ring is conservatively omitted from collision,visual unchanged.",
+  "floor_partition": {
+    "state": "passed_exact_convex_halfspace_partition",
+    "unix": 1794563802.5215771,
+    "original_asset": {
+      "file": "assets/fixture_training/000.obj",
+      "role": "bottom_floor",
+      "volume_m3": 6.268723968093662e-05,
+      "vertices": 281,
+      "faces": 558,
+      "bounds_m": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.2,
+          0.13,
+          0.004699999809265
+        ]
+      ],
+      "sha256": "6f0b9a1b112ccc36fc7ae45d7c9b9da28d07710601c1742f6f4ecf4bf452c166"
+    },
+    "original_assets_manifest_sha256": "e0d711051345db8b188da34e53d8429a5cf15ec2ea44a4f1946556bd7b171f0a",
+    "original_audit_sha256": "dbb7fa9b340a83408c133692b33daa508bfa1c7d71848c8a6400010cc168e299",
+    "cut_planes_m": {
+      "x": 0.1,
+      "y": 0.065
+    },
+    "proof": "Each quarter is source convex polyhedron intersected with one X and one Y closed halfspace. Opposite halfspaces exhaust source; quadrant interiors are disjoint. Shared cut planes have zero thickness and identical coordinates. No exterior surface simplification.",
+    "original_volume_m3": 6.268723968093662e-05,
+    "quarter_volume_sum_m3": 6.268723968093657e-05,
+    "volume_absolute_error_m3": 4.0657581468206416e-20,
+    "volume_relative_error": 6.485782700776744e-16,
+    "union_probe_count": 22854,
+    "union_probe_disagreement_count": 0,
+    "seam_probe_count": 10854,
+    "seam_neighbor_offset_m": 1e-09,
+    "unchanged_other_asset_count": 71,
+    "all_original_72_assets_sha256_unchanged": true,
+    "quarters": [
+      {
+        "index": 0,
+        "native_npolygonmax": 42,
+        "maximum_vertex_outside_source_m": 8.326672684688674e-17,
+        "watertight": true,
+        "winding_consistent": true,
+        "euler_number": 2,
+        "minimum_triangle_area_m2": 1.7147202965803482e-11
+      },
+      {
+        "index": 1,
+        "native_npolygonmax": 43,
+        "maximum_vertex_outside_source_m": 5.551115123125783e-17,
+        "watertight": true,
+        "winding_consistent": true,
+        "euler_number": 2,
+        "minimum_triangle_area_m2": 1.7152069980723182e-11
+      },
+      {
+        "index": 2,
+        "native_npolygonmax": 42,
+        "maximum_vertex_outside_source_m": 2.2551405187698492e-17,
+        "watertight": true,
+        "winding_consistent": true,
+        "euler_number": 2,
+        "minimum_triangle_area_m2": 1.7147202965803482e-11
+      },
+      {
+        "index": 3,
+        "native_npolygonmax": 43,
+        "maximum_vertex_outside_source_m": 1.111307226797642e-17,
+        "watertight": true,
+        "winding_consistent": true,
+        "euler_number": 2,
+        "minimum_triangle_area_m2": 1.626595661226308e-11
+      }
+    ],
+    "actual_native_polygon_max": 43,
+    "corrected_early_estimate": "Early37prediction disproved by exact section: curved source facets give real42/43-sided X cut polygons. Retained all geometric extrema; no decimation or polygon-cap truncation.",
+    "unchanged_physics": [
+      "MULTICCD",
+      "nconmax256",
+      "njmax2000",
+      "effort_limits",
+      "contact_parameters",
+      "mount_transform",
+      "wrist_slot",
+      "hand_geometry",
+      "cube_geometry",
+      "raw_STL_visual"
+    ]
+  },
+  "validated_unix": 1794563820.2425034,
+  "validation": {
+    "aperture_random_samples": 6000,
+    "aperture_raw_void_samples": 5624,
+    "aperture_raw_void_filled_by_convex_pieces": 23,
+    "aperture_false_fill_maximum_raw_surface_distance_m": 0.00017928890301067334,
+    "broad_aperture_box_samples": 3000,
+    "broad_box_raw_void_fill_count": 0,
+    "central_aperture_bounds_m": [
+      [
+        0.071,
+        0.047,
+        0.028
+      ],
+      [
+        0.086,
+        0.083,
+        0.052
+      ]
+    ],
+    "central_aperture_samples": 3000,
+    "central_raw_void_samples": 3000,
+    "central_raw_void_filled_by_convex_pieces": 0,
+    "whole_bbox_samples": 6000,
+    "sampled_false_positive_count": 1,
+    "sampled_false_negative_count": 243,
+    "protected_neck_perimeter_probe_margin_m": 0.00015,
+    "protected_neck_probe_count": 2000,
+    "protected_neck_probe_collision_count": 0,
+    "hand_base_surface_vertex_samples": 8688,
+    "hand_base_maximum_sampled_collider_penetration_m": 0.0,
+    "source_surface_samples": 2500,
+    "source_surface_outside_collider_count": 262,
+    "source_surface_to_union_outside_distance_maximum_m": 0.0029673533074112413,
+    "collider_surface_samples": 4000,
+    "exposed_collider_surface_samples": 3360,
+    "exposed_collider_surface_to_raw_distance_maximum_m": 0.0078031517686069675,
+    "exposed_collider_surface_to_raw_distance_p99_m": 0.004135163486099717,
+    "exposed_collider_surface_inside_raw_count": 2434,
+    "outward_excess_exposed_surface_sample_count": 926,
+    "outward_excess_surface_to_raw_distance_maximum_m": 0.002584606633955758,
+    "conservative_interior_collider_surface_to_raw_distance_maximum_m": 0.0078031517686069675,
+    "wrist_slot_front_region_surface_samples": 83,
+    "wrist_slot_front_region_surface_to_raw_maximum_m": 0.00019433611965476735,
+    "per_role_exposed_surface_to_raw_maximum_m": {
+      "authored_rear_rail_wedge": 0.004824145154702829,
+      "bottom_floor_quarter": 0.004373332315500665,
+      "neck_safe_ring_prism": 0.0078031517686069675,
+      "upper_plate": 0.0033
+    },
+    "worst_exposed_point": {
+      "point_m": [
+        0.07484033276068146,
+        0.09290396949330064,
+        0.008001
+      ],
+      "role": "neck_safe_ring_prism"
+    }
+  },
+  "method": "Exact planar-source triangles merged into convex polygons then extruded; protected neck enlarged0.2mm. Rounded footprint bottom and4low rail/foot wedges.",
+  "limitations": [
+    "Small fastener bores/recesses and some curved transitions are simplified in collision; visual mesh unchanged.",
+    "Metrics are deterministic samples,not a certified global Hausdorff bound. Simplification around bolt recesses may exceed wrist-slot surface error.",
+    "No hardware pose,screw preload,print compliance or complete finger/closure trajectory has been certified."
+  ]
+}
